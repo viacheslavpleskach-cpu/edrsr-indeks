@@ -1,0 +1,56 @@
+# Перевірка: чи можна збирати індекс ЄДРСР на серверах GitHub Actions (доступ до сайту ДСА / data.gov.ua,
+# ресурси сервера, пробна збірка поточної частини без публікації).
+# Автор: В'ячеслав Плескач
+name: Перевірка доступу і пробна збірка
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/perevirka-dostupu.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dostup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ресурси сервера
+        run: |
+          nproc; free -h; df -h / /mnt 2>/dev/null || df -h /
+      - name: Доступ до джерел
+        run: |
+          for u in https://dsa.court.gov.ua/open_data_json.php?json=7636 \
+                   https://court.gov.ua/opendata/ \
+                   "https://data.gov.ua/api/3/action/package_show?id=16ab7f06-7414-405f-8354-0a492475272d" \
+                   https://od.reyestr.court.gov.ua/ ; do
+            curl -sS -o /dev/null -m 60 -w "%{http_code}  %{time_total}s  $u\n" "$u" || echo "НЕДОСТУПНО  $u"
+          done
+      - name: Швидкість завантаження архіву 2026 (сайт ДСА, потім data.gov.ua)
+        run: |
+          URL=$(curl -sS -m 60 "https://dsa.court.gov.ua/open_data_json.php?json=7636" | python3 -c "import sys,json; f={k:v for d in json.load(sys.stdin)['Файли'] for k,v in d.items()}; print(f.get('edrsr_data_2026.zip',''))" || true)
+          echo "ДСА: $URL"
+          if [ -n "$URL" ]; then curl -sS -L -o /tmp/a.zip -m 900 -w "ДСА: %{http_code} %{size_download} байт за %{time_total}s\n" "$URL" || echo "ДСА: помилка"; fi
+          PURL=$(curl -sS -m 60 "https://data.gov.ua/api/3/action/package_show?id=16ab7f06-7414-405f-8354-0a492475272d" | python3 -c "import sys,json; r=json.load(sys.stdin)['result']['resources']; print([x['url'] for x in r if x['name'].endswith('.zip')][0])" || true)
+          echo "data.gov.ua: $PURL"
+          if [ -n "$PURL" ]; then curl -sS -L -o /tmp/b.zip -m 900 -w "data.gov.ua: %{http_code} %{size_download} байт за %{time_total}s\n" "$PURL" || echo "data.gov.ua: помилка"; fi
+          ls -la /tmp/*.zip || true
+
+  probna-zbirka:
+    needs: dostup
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Скрипти і залежності
+        run: |
+          git clone --depth 1 https://github.com/viacheslavpleskach-cpu/edrsr-tool "$RUNNER_TEMP/edrsr-tool"
+          git -C "$RUNNER_TEMP/edrsr-tool" log -1 --format='%h %s'
+          python -m pip install -q duckdb striprtf openpyxl pypdf
+      - name: Пробна збірка поточної частини (без публікації)
+        run: |
+          cd "$RUNNER_TEMP"
+          /usr/bin/time -v python -I edrsr-tool/edrsr_indeks.py build --chastyna potochna --out ix_p --memory 10GB 2> zbirka.log || true
+          grep -vE '^\s+(Average|Major|Minor|Volun|Invol|Swaps|File sys|Socket|Signals|Page size|Percent|Exit)' zbirka.log | tail -25
+          python -I edrsr-tool/edrsr_indeks.py perevir --dir ix_p --sha || true
+          du -sh ix_p ~/.cache/edrsr 2>/dev/null; df -h /
