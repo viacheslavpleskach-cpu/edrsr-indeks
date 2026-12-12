@@ -1,0 +1,51 @@
+# Збірка і публікація індексу ЄДРСР (edrsr_indeks.py з edrsr-tool): поточна частина — щодня, архівна — щонеділі.
+# Публікує релізи і meta.json цього репозиторію вбудованим токеном GitHub (лише цей репозиторій).
+# Автор: В'ячеслав Плескач
+name: Збірка індексу ЄДРСР
+on:
+  schedule:
+    - cron: '23 7 * * *'     # поточна частина щодня, ~09:23 за Києвом (ДСА оновлює архіви ~05:00–07:00); GitHub може запізнюватися
+    - cron: '47 8 * * 0'     # архівна частина щонеділі, ~10:47 за Києвом
+  push:
+    branches: [main]
+    paths: ['.github/workflows/zbirka.yml']
+  workflow_dispatch:
+    inputs:
+      chastyna:
+        description: 'Частина індексу'
+        type: choice
+        options: [potochna, arkhiv]
+        default: potochna
+permissions:
+  contents: write
+concurrency:
+  group: zbirka              # meta.json оновлює по одній збірці
+  cancel-in-progress: false
+jobs:
+  zbirka:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: Яку частину збирати
+        id: ch
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "47 8 * * 0" ]; then CH=arkhiv
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then CH="${{ inputs.chastyna }}"
+          else CH=potochna; fi
+          echo "chastyna=$CH" >> "$GITHUB_OUTPUT"; echo "Частина: $CH"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Скрипти і залежності
+        run: |
+          git clone --depth 1 https://github.com/viacheslavpleskach-cpu/edrsr-tool "$RUNNER_TEMP/edrsr-tool"
+          git -C "$RUNNER_TEMP/edrsr-tool" log -1 --format='edrsr-tool: %h %s'
+          python -m pip install -q duckdb striprtf openpyxl pypdf
+      - name: Збірка
+        run: python -I "$RUNNER_TEMP/edrsr-tool/edrsr_indeks.py" build --chastyna ${{ steps.ch.outputs.chastyna }} --out "$RUNNER_TEMP/ix" --memory 10GB
+      - name: Перевірка
+        run: python -I "$RUNNER_TEMP/edrsr-tool/edrsr_indeks.py" perevir --dir "$RUNNER_TEMP/ix" --sha
+      - name: Публікація
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -I "$RUNNER_TEMP/edrsr-tool/edrsr_indeks.py" publikuj --dir "$RUNNER_TEMP/ix" --repo "${{ github.repository }}"
