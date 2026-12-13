@@ -9,10 +9,10 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-13T14:43",
-   "zibrano_utc": 1797165815,
+   "zibrano": "2026-12-14T01:00",
+   "zibrano_utc": 1797202812,
    "edrsr_indeks": "1.0.1",
-   "edrsr": "4.1.2",
+   "edrsr": "4.1.4",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
@@ -1128,12 +1128,12 @@
      "size": 2184101
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "2c692346da5f0389360dff8c5a37f4d10e08a85928f705c96e92c2c04a380593",
-     "size": 3008039
+     "sha256": "8a76ce8c73bba5ab50e109bdf4a1825d05b7ed5457e54cfddb0eb91b139bea8d",
+     "size": 3003587
     }
    },
    "poperedzhennia": [],
-   "tag": "p-20261213-1443"
+   "tag": "p-20261214-0100"
   },
   "arkhiv": {
    "format": 1,
@@ -3186,5 +3186,5 @@
    "tag": "a-20261212-2253"
   }
  },
- "onovleno": "2026-12-13T14:48"
+ "onovleno": "2026-12-14T01:05"
 }
