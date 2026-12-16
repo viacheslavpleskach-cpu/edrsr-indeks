@@ -9,15 +9,14 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-15T20:44",
-   "zibrano_utc": 1797360285,
+   "zibrano": "2026-12-16T05:02",
+   "zibrano_utc": 1797390169,
    "edrsr_indeks": "1.0.1",
    "edrsr": "4.1.4",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
    "novi_dni": [
-    "2026-11-15",
     "2026-11-16",
     "2026-11-17",
     "2026-11-18",
@@ -234,10 +233,6 @@
     "justice_kinds.csv": {
      "sha256": "5d184462d8f3ef852e8a4a845dfca84a8d5d435316b67bce18ad731e64d77e90",
      "size": 163
-    },
-    "novi_2026-11-15.parquet": {
-     "sha256": "ac93cbc049e29da400a76d90f9dbd3934170db7039095f84515e9bc15cc219d5",
-     "size": 2294
     },
     "novi_2026-11-16.parquet": {
      "sha256": "ea3ed40151cff2e5b28125ad93fbc5c0b2aa31f6094610db22c6e093a63a9659",
@@ -1128,12 +1123,12 @@
      "size": 2188639
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "876c774b7e6c1ae6c4d3cceb7a59555fcc5141d9361ef42215305e7a9b9cd525",
-     "size": 3008123
+     "sha256": "7e4c3b7663558987b9d3d1134e6e0b61cf1fc4e622783501e7b5235009dceb23",
+     "size": 3013621
     }
    },
    "poperedzhennia": [],
-   "tag": "p-20261215-2044"
+   "tag": "p-20261216-0502"
   },
   "arkhiv": {
    "format": 1,
@@ -3176,5 +3171,5 @@
    "tag": "a-20261214-0226"
   }
  },
- "onovleno": "2026-12-15T20:50"
+ "onovleno": "2026-12-16T05:09"
 }
