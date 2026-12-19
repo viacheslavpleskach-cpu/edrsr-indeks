@@ -5,6 +5,8 @@
 # запускає себе для решти (workflow_dispatch вбудованим токеном дозволено); поки ланцюжок не завершено,
 # щоденний дорахунок пропускається (поле lantsiuh в erdr_meta.json), щоб не витіснити з черги наступну групу.
 # Точний щоденний запуск дорахунку (10:00) — годинник NAS (sdi-nas rozklad.json, «erdr»); розклад нижче — запасний.
+# Дорахування без змін не публікує реліз, але оновлює поле perevireno в erdr_meta.json (erdr_indeks.py 1.2.0+, vidmitka),
+# щоб «Сторож Judex» бачив, що дорахування працює.
 # Автор: В'ячеслав Плескач
 name: Збірка покажчика ЄРДР
 on:
@@ -80,7 +82,8 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if [ "$REZHYM" = "dorakhunok" ] && [ "$(cat "$RUNNER_TEMP/ix/.zmin" 2>/dev/null || echo 1)" = "0" ]; then
-            echo "Змін немає — реліз не публікується"; exit 0; fi
+            echo "Змін немає — реліз не публікується; у erdr_meta.json оновлюється лише perevireno"
+            python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" vidmitka --repo "${{ github.repository }}"; exit 0; fi
           python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" publikuj --dir "$RUNNER_TEMP/ix" --repo "${{ github.repository }}" \
             --lantsiuh "${{ steps.r.outputs.dali }}"
       - name: Наступна група років
