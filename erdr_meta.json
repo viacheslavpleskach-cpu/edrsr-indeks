@@ -1,0 +1,68 @@
+{
+ "format": 1,
+ "repo": "viacheslavpleskach-cpu/edrsr-indeks",
+ "tag": "e-20261219-1441",
+ "zibrano": "2026-12-19T14:41",
+ "sudy": {
+  "2606": "Печерський районний суд міста Києва",
+  "4824": "Київський апеляційний суд",
+  "4910": "Вищий антикорупційний суд",
+  "9941": "Касаційний кримінальний суд Верховного Суду"
+ },
+ "vyd": "кримінальні (justice_kind 2)",
+ "roky": [
+  2018,
+  2019
+ ],
+ "kilkist": {
+  "2018": {
+   "dokumentiv": 93723,
+   "z_tekstom": 74527,
+   "ne_zavantazheno": 0,
+   "vylucheno": 19196,
+   "z_nomerom": 37892,
+   "par": 40541,
+   "nomeriv": 10153
+  },
+  "2019": {
+   "dokumentiv": 113322,
+   "z_tekstom": 83598,
+   "ne_zavantazheno": 6551,
+   "vylucheno": 23173,
+   "z_nomerom": 44063,
+   "par": 48186,
+   "nomeriv": 13788
+  }
+ },
+ "lantsiuh": "2020-2021;2022-2023;2024-2025;2026",
+ "files": {
+  "dok_2018.parquet": {
+   "bytes": 611963,
+   "sha256": "98fc18e2645ae3a2e0e0fc5f7e20e62c3bcea70b0fa2c4d64e2a0414db0ca9da"
+  },
+  "dok_2019.parquet": {
+   "bytes": 751786,
+   "sha256": "91f38816240becb8bfd9ec7dd00801a7a307a4f5ca5e101cd569db96a7fb0d7c"
+  },
+  "opysky_2018.parquet": {
+   "bytes": 42041,
+   "sha256": "cebeb1fd897dc7fd913ff4633872dbd8ba19457b350fa9f21acc16f0da90207e"
+  },
+  "opysky_2019.parquet": {
+   "bytes": 56018,
+   "sha256": "977eef47363f1192a00e0955e0938397c5073cd5898f18f0353fbe2b34470f7d"
+  },
+  "pary_2018.parquet": {
+   "bytes": 545713,
+   "sha256": "46b81a886002aa9eeb2bd7021c24542c15af0039a7bf80c37bd1d51ca37a6aeb"
+  },
+  "pary_2019.parquet": {
+   "bytes": 659649,
+   "sha256": "75a20739a62c090dcaca387ab941432fa596dd265a4628e957bc4cfaa5c05516"
+  },
+  "erdr.json": {
+   "bytes": 3287,
+   "sha256": "f6145d535bf1c6b3b75f30338eed9ca8a106dcb99bc0d44395f85a42c5bd6fc8"
+  }
+ }
+}
