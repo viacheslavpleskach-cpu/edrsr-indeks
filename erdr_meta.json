@@ -1,8 +1,8 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261219-2208",
- "zibrano": "2026-12-19T22:08",
+ "tag": "e-20261219-2259",
+ "zibrano": "2026-12-19T22:59",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -18,7 +18,8 @@
   2022,
   2023,
   2024,
-  2025
+  2025,
+  2026
  ],
  "kilkist": {
   "2018": {
@@ -92,9 +93,18 @@
    "z_nomerom": 58599,
    "par": 66249,
    "nomeriv": 14243
+  },
+  "2026": {
+   "dokumentiv": 101677,
+   "z_tekstom": 83828,
+   "ne_zavantazheno": 3,
+   "vylucheno": 17846,
+   "z_nomerom": 51932,
+   "par": 59229,
+   "nomeriv": 13474
   }
  },
- "lantsiuh": "2026",
+ "lantsiuh": "",
  "files": {
   "dok_2018.parquet": {
    "bytes": 611963,
@@ -128,6 +138,10 @@
    "bytes": 761390,
    "sha256": "fbc27f808867e5fce9ef10794842b36c8057694d33cb56b6a7be7018f725c0ea"
   },
+  "dok_2026.parquet": {
+   "bytes": 653797,
+   "sha256": "fb2c8f2bf8654cd3a5fcf82a35a1db2193d48f4001ff54133e305c64796c8854"
+  },
   "opysky_2018.parquet": {
    "bytes": 42041,
    "sha256": "cebeb1fd897dc7fd913ff4633872dbd8ba19457b350fa9f21acc16f0da90207e"
@@ -159,6 +173,10 @@
   "opysky_2025.parquet": {
    "bytes": 43070,
    "sha256": "4ee59efc4128e7c727e5eaae32d7a476e3dde06bb92f106dde27972f84f44afe"
+  },
+  "opysky_2026.parquet": {
+   "bytes": 32240,
+   "sha256": "35efc501f3f06f40733318c4ea2a6981ec4104a52cafa1eb97a1082c6f9bb710"
   },
   "pary_2018.parquet": {
    "bytes": 545713,
@@ -192,9 +210,13 @@
    "bytes": 833760,
    "sha256": "823c30dc7c793293730d36f33284d411d4b9ed32c5aabbf5aa75d9d45b896538"
   },
+  "pary_2026.parquet": {
+   "bytes": 741380,
+   "sha256": "9cfeea5225b3fa5636f192db1c32389e848f39f5b776a7ec86afd5136bc58b39"
+  },
   "erdr.json": {
-   "bytes": 6897,
-   "sha256": "30a28a932b6d724f8579c2ba594f039bbcb3e00630c8a85efe7cec2c540c7795"
+   "bytes": 7493,
+   "sha256": "ca5f28572129b905d94a0c5155bbca2ed8b7cbfc905507ff266c6e6ba2891097"
   }
  }
 }
