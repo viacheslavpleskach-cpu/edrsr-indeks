@@ -9,8 +9,8 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-19T09:22",
-   "zibrano_utc": 1797664963,
+   "zibrano": "2026-12-19T10:28",
+   "zibrano_utc": 1797668930,
    "edrsr_indeks": "1.0.1",
    "edrsr": "4.1.4",
    "shardiv": 128,
@@ -1123,15 +1123,15 @@
      "size": 2199700
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "6d93a2456b0bd77634f2a86c2cdfc4702dde5bebe69f290d67dcd49dadf5d4dc",
-     "size": 3008501
+     "sha256": "2733a23c08884f7c3b192bd72447e18d631b1d097236472f47de9c52bf9d3128",
+     "size": 3013468
     }
    },
    "poperedzhennia": [
-    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
+    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
+    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
    ],
-   "tag": "p-20261219-0922"
+   "tag": "p-20261219-1028"
   },
   "arkhiv": {
    "format": 1,
@@ -3174,5 +3174,5 @@
    "tag": "a-20261214-0226"
   }
  },
- "onovleno": "2026-12-19T09:28"
+ "onovleno": "2026-12-19T10:34"
 }
