@@ -33,7 +33,7 @@ jobs:
           elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then CH="${{ inputs.chastyna }}"
           else CH=potochna; fi
           echo "chastyna=$CH" >> "$GITHUB_OUTPUT"; echo "Частина: $CH"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Скрипти і залежності
