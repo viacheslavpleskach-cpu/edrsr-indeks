@@ -4,6 +4,7 @@
 # Збірка кількох груп років — ланцюжком: roky «2018-2019;2020-2021» → після публікації першої групи процес сам
 # запускає себе для решти (workflow_dispatch вбудованим токеном дозволено); поки ланцюжок не завершено,
 # щоденний дорахунок пропускається (поле lantsiuh в erdr_meta.json), щоб не витіснити з черги наступну групу.
+# Точний щоденний запуск дорахунку (10:00) — годинник NAS (sdi-nas rozklad.json, «erdr»); розклад нижче — запасний.
 # Автор: В'ячеслав Плескач
 name: Збірка покажчика ЄРДР
 on:
@@ -32,7 +33,8 @@ jobs:
       - name: Чи запускати
         id: u
         run: |
-          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          # zbir вручну — завжди; дорахунок (розклад GitHub, годинник NAS чи вручну) — лише коли покажчик є і ланцюжок завершено
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.rezhym }}" = "zbir" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           M=$(curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/main/erdr_meta.json" || true)
           if [ -z "$M" ]; then echo "Покажчика ще немає — дорахунок пропущено"; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           L=$(printf '%s' "$M" | python3 -c "import json,sys; print(json.load(sys.stdin).get('lantsiuh',''))")
