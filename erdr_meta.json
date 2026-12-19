@@ -1,8 +1,8 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261219-1733",
- "zibrano": "2026-12-19T17:33",
+ "tag": "e-20261219-1933",
+ "zibrano": "2026-12-19T19:33",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -14,7 +14,9 @@
   2018,
   2019,
   2020,
-  2021
+  2021,
+  2022,
+  2023
  ],
  "kilkist": {
   "2018": {
@@ -52,9 +54,27 @@
    "z_nomerom": 51493,
    "par": 57553,
    "nomeriv": 15719
+  },
+  "2022": {
+   "dokumentiv": 80250,
+   "z_tekstom": 67672,
+   "ne_zavantazheno": 261,
+   "vylucheno": 12317,
+   "z_nomerom": 40638,
+   "par": 45098,
+   "nomeriv": 12590
+  },
+  "2023": {
+   "dokumentiv": 124762,
+   "z_tekstom": 103587,
+   "ne_zavantazheno": 231,
+   "vylucheno": 20944,
+   "z_nomerom": 62167,
+   "par": 68769,
+   "nomeriv": 16365
   }
  },
- "lantsiuh": "2022-2023;2024-2025;2026",
+ "lantsiuh": "2024-2025;2026",
  "files": {
   "dok_2018.parquet": {
    "bytes": 611963,
@@ -72,6 +92,14 @@
    "bytes": 794327,
    "sha256": "b961ebf71c085cfbcc723ffdf9f182628bc9df1b3745f6c653d42792a6fc8c3f"
   },
+  "dok_2022.parquet": {
+   "bytes": 528263,
+   "sha256": "766892e0bcd8ab5c2b9a57eb997fee32b5404777c7390504d4209297e6eb03ff"
+  },
+  "dok_2023.parquet": {
+   "bytes": 807847,
+   "sha256": "833597f4ec6d76d360ae122459d386923a84c188e054b1e0ed023e8714df5b1c"
+  },
   "opysky_2018.parquet": {
    "bytes": 42041,
    "sha256": "cebeb1fd897dc7fd913ff4633872dbd8ba19457b350fa9f21acc16f0da90207e"
@@ -87,6 +115,14 @@
   "opysky_2021.parquet": {
    "bytes": 59363,
    "sha256": "0953fb38efbc325d2168e9cd0c372b9cea641d4651fc1550b000e90da40f44d1"
+  },
+  "opysky_2022.parquet": {
+   "bytes": 40108,
+   "sha256": "3b3a8d5da1d8db266f86351c817ee7ef76dac32f142f0ba7251595ecbba356fc"
+  },
+  "opysky_2023.parquet": {
+   "bytes": 47358,
+   "sha256": "9d7d5a9901811338e75bceeee1eb14e41136668f97a6b86dbfa0ddb7b8b3bd24"
   },
   "pary_2018.parquet": {
    "bytes": 545713,
@@ -104,9 +140,17 @@
    "bytes": 764531,
    "sha256": "acadfd119393aeaefbd794ba1d0adcf15005d8392f0ae77c05338813838450d7"
   },
+  "pary_2022.parquet": {
+   "bytes": 596226,
+   "sha256": "e5b3016ecefef4e574971e8f1d58584277be25f3719cfa988ea41df1eaad8daf"
+  },
+  "pary_2023.parquet": {
+   "bytes": 881582,
+   "sha256": "79f20ed1b147518fb2a6dc14345c75c18986d2b259c79c0c1eb7a1f09ba283e4"
+  },
   "erdr.json": {
-   "bytes": 4489,
-   "sha256": "24c435085849ea755f9db7bf9c57eac01312800db37c6a456f6000bc1a5574f3"
+   "bytes": 5695,
+   "sha256": "501f7b99bcb65f5c0294593831a021c4fd909162230213ac96ce58eb2d3e505b"
   }
  }
 }
