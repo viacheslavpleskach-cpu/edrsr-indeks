@@ -1,0 +1,88 @@
+# Покажчик номерів ЄРДР (erdr_indeks.py з edrsr-tool): щоденне дорахування нових документів; повна збірка років — вручну.
+# Суди: Печерський районний суд м. Києва, Київський апеляційний суд, ВАКС, ККС ВС; кримінальні, ухвалені з 2018 р.
+# Публікує релізи e-… і erdr_meta.json цього репозиторію вбудованим токеном GitHub (лише цей репозиторій).
+# Збірка кількох груп років — ланцюжком: roky «2018-2019;2020-2021» → після публікації першої групи процес сам
+# запускає себе для решти (workflow_dispatch вбудованим токеном дозволено); поки ланцюжок не завершено,
+# щоденний дорахунок пропускається (поле lantsiuh в erdr_meta.json), щоб не витіснити з черги наступну групу.
+# Автор: В'ячеслав Плескач
+name: Збірка покажчика ЄРДР
+on:
+  schedule:
+    - cron: '53 8 * * *'     # щодня ~10:53 за Києвом, після «Збірки індексу ЄДРСР» (~09:23); GitHub може запізнюватися
+  workflow_dispatch:
+    inputs:
+      rezhym:
+        description: 'dorakhunok — нові й змінені документи; zbir — повністю перебудувати роки'
+        type: choice
+        options: [dorakhunok, zbir]
+        default: dorakhunok
+      roky:
+        description: 'Для zbir: роки ухвалення, групи через ; (напр. 2018-2019;2020-2021) — кожна група окремим запуском'
+        type: string
+        default: ''
+permissions:
+  contents: write
+  actions: write
+jobs:
+  umova:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.u.outputs.run }}
+    steps:
+      - name: Чи запускати
+        id: u
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          M=$(curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/main/erdr_meta.json" || true)
+          if [ -z "$M" ]; then echo "Покажчика ще немає — дорахунок пропущено"; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          L=$(printf '%s' "$M" | python3 -c "import json,sys; print(json.load(sys.stdin).get('lantsiuh',''))")
+          if [ -n "$L" ]; then echo "Триває збірка років ($L) — дорахунок пропущено"; echo "run=false" >> "$GITHUB_OUTPUT"
+          else echo "run=true" >> "$GITHUB_OUTPUT"; fi
+  erdr:
+    needs: umova
+    if: needs.umova.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency:
+      group: erdr              # erdr_meta.json оновлює по одній збірці
+      cancel-in-progress: false
+    env:
+      REZHYM: ${{ github.event_name == 'schedule' && 'dorakhunok' || inputs.rezhym }}
+      ROKY: ${{ inputs.roky }}
+    steps:
+      - name: Режим і роки
+        id: r
+        run: |
+          PERSHI="${ROKY%%;*}"; DALI=""
+          case "$ROKY" in *";"*) DALI="${ROKY#*;}";; esac
+          if [ "$REZHYM" = "zbir" ] && [ -z "$PERSHI" ]; then echo "::error::Для zbir задайте roky"; exit 1; fi
+          echo "pershi=$PERSHI" >> "$GITHUB_OUTPUT"; echo "dali=$DALI" >> "$GITHUB_OUTPUT"
+          echo "Режим: $REZHYM; роки: ${PERSHI:-усі (дорахунок)}; далі: ${DALI:-—}"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Скрипти і залежності
+        run: |
+          git clone --depth 1 https://github.com/viacheslavpleskach-cpu/edrsr-tool "$RUNNER_TEMP/edrsr-tool"
+          git -C "$RUNNER_TEMP/edrsr-tool" log -1 --format='edrsr-tool: %h %s'
+          python -m pip install -q duckdb striprtf openpyxl pypdf
+      - name: Збір
+        run: |
+          T="$RUNNER_TEMP/edrsr-tool/erdr_indeks.py"
+          if [ "$REZHYM" = "zbir" ]; then python -I "$T" zbir --roky "${{ steps.r.outputs.pershi }}" --out "$RUNNER_TEMP/ix"
+          else python -I "$T" dorakhunok --out "$RUNNER_TEMP/ix"; fi
+      - name: Перевірка
+        run: python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" perevir --dir "$RUNNER_TEMP/ix" --sha
+      - name: Публікація
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$REZHYM" = "dorakhunok" ] && [ "$(cat "$RUNNER_TEMP/ix/.zmin" 2>/dev/null || echo 1)" = "0" ]; then
+            echo "Змін немає — реліз не публікується"; exit 0; fi
+          python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" publikuj --dir "$RUNNER_TEMP/ix" --repo "${{ github.repository }}" \
+            --lantsiuh "${{ steps.r.outputs.dali }}"
+      - name: Наступна група років
+        if: steps.r.outputs.dali != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run erdr.yml --repo "${{ github.repository }}" -f rezhym=zbir -f roky="${{ steps.r.outputs.dali }}"
