@@ -73,7 +73,7 @@ jobs:
           echo "sha=$(git -C "$RUNNER_TEMP/edrsr-tool" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
           # версії закріплено (аудит ЄДРСР № 31): оновлювати свідомо, разом із тестами edrsr-tool
           python -m pip install -q duckdb==2.0.1 striprtf==0.0.35 openpyxl==3.1.5 pypdf==6.17.0
-          python -m pip freeze | grep -iE '^(duckdb|striprtf|openpyxl|pypdf)==
+          python -m pip freeze | grep -iE '^(duckdb|striprtf|openpyxl|pypdf)=='
       - name: Збір
         run: |
           T="$RUNNER_TEMP/edrsr-tool/erdr_indeks.py"
