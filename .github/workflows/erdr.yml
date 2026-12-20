@@ -66,10 +66,14 @@ jobs:
         with:
           python-version: '3.12'
       - name: Скрипти і залежності
+        id: kod
         run: |
           git clone --depth 1 https://github.com/viacheslavpleskach-cpu/edrsr-tool "$RUNNER_TEMP/edrsr-tool"
-          git -C "$RUNNER_TEMP/edrsr-tool" log -1 --format='edrsr-tool: %h %s'
-          python -m pip install -q duckdb striprtf openpyxl pypdf
+          git -C "$RUNNER_TEMP/edrsr-tool" log -1 --format='edrsr-tool: %H %s'
+          echo "sha=$(git -C "$RUNNER_TEMP/edrsr-tool" rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          # версії закріплено (аудит ЄДРСР № 31): оновлювати свідомо, разом із тестами edrsr-tool
+          python -m pip install -q duckdb==2.0.1 striprtf==0.0.35 openpyxl==3.1.5 pypdf==6.17.0
+          python -m pip freeze | grep -iE '^(duckdb|striprtf|openpyxl|pypdf)==
       - name: Збір
         run: |
           T="$RUNNER_TEMP/edrsr-tool/erdr_indeks.py"
@@ -77,6 +81,12 @@ jobs:
           else python -I "$T" dorakhunok --out "$RUNNER_TEMP/ix"; fi
       - name: Перевірка
         run: python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" perevir --dir "$RUNNER_TEMP/ix" --sha
+      - name: Код публікації — той самий коміт без змін
+        run: |
+          # токен отримує лише крок публікації; перед ним перевіряємо, що клон не змінено під час збірки (аудит № 31)
+          test "$(git -C "$RUNNER_TEMP/edrsr-tool" rev-parse HEAD)" = "${{ steps.kod.outputs.sha }}"
+          test -z "$(git -C "$RUNNER_TEMP/edrsr-tool" status --porcelain --untracked-files=no)"
+          echo "edrsr-tool ${{ steps.kod.outputs.sha }} — без змін"
       - name: Публікація
         env:
           GH_TOKEN: ${{ github.token }}
