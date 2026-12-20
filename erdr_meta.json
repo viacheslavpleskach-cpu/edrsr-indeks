@@ -1,9 +1,9 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261220-1011",
- "zibrano": "2026-12-20T10:11",
- "perevireno": "2026-12-20T10:11",
+ "tag": "e-20261220-1746",
+ "zibrano": "2026-12-20T17:46",
+ "perevireno": "2026-12-20T17:46",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -29,19 +29,35 @@
    "ne_zavantazheno": 0,
    "nemaie_failu": 0,
    "vylucheno": 19196,
-   "z_nomerom": 37892,
-   "par": 40541,
-   "nomeriv": 10153
+   "z_nomerom": 37891,
+   "par": 40540,
+   "nomeriv": 10152,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 67901,
+   "bez_adresy": 0,
+   "z_oznakamy": 6626,
+   "bez_oznak": 67901,
+   "skorocheni": 329,
+   "neprydatnyi_tekst": 0,
+   "bez_nomera": 36636
   },
   "2019": {
    "dokumentiv": 113322,
-   "z_tekstom": 83598,
+   "z_tekstom": 83597,
    "ne_zavantazheno": 0,
    "nemaie_failu": 6551,
    "vylucheno": 23173,
    "z_nomerom": 44063,
-   "par": 48186,
-   "nomeriv": 13788
+   "par": 48185,
+   "nomeriv": 13787,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 76775,
+   "bez_adresy": 0,
+   "z_oznakamy": 6822,
+   "bez_oznak": 76775,
+   "skorocheni": 357,
+   "neprydatnyi_tekst": 1,
+   "bez_nomera": 39534
   },
   "2020": {
    "dokumentiv": 114017,
@@ -51,7 +67,15 @@
    "vylucheno": 26459,
    "z_nomerom": 47342,
    "par": 52782,
-   "nomeriv": 14471
+   "nomeriv": 14471,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 80598,
+   "bez_adresy": 0,
+   "z_oznakamy": 6959,
+   "bez_oznak": 80598,
+   "skorocheni": 540,
+   "neprydatnyi_tekst": 0,
+   "bez_nomera": 40215
   },
   "2021": {
    "dokumentiv": 123223,
@@ -59,9 +83,17 @@
    "ne_zavantazheno": 1,
    "nemaie_failu": 3,
    "vylucheno": 31229,
-   "z_nomerom": 51493,
-   "par": 57553,
-   "nomeriv": 15719
+   "z_nomerom": 51492,
+   "par": 57552,
+   "nomeriv": 15718,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 84700,
+   "bez_adresy": 0,
+   "z_oznakamy": 7290,
+   "bez_oznak": 84700,
+   "skorocheni": 555,
+   "neprydatnyi_tekst": 0,
+   "bez_nomera": 40498
   },
   "2022": {
    "dokumentiv": 80250,
@@ -71,102 +103,158 @@
    "vylucheno": 12317,
    "z_nomerom": 40638,
    "par": 45098,
-   "nomeriv": 12590
+   "nomeriv": 12590,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 62347,
+   "bez_adresy": 0,
+   "z_oznakamy": 5325,
+   "bez_oznak": 62347,
+   "skorocheni": 472,
+   "neprydatnyi_tekst": 0,
+   "bez_nomera": 27034
   },
   "2023": {
    "dokumentiv": 124762,
-   "z_tekstom": 103587,
+   "z_tekstom": 103586,
    "ne_zavantazheno": 0,
    "nemaie_failu": 231,
    "vylucheno": 20944,
    "z_nomerom": 62167,
-   "par": 68769,
-   "nomeriv": 16365
+   "par": 68768,
+   "nomeriv": 16364,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 95427,
+   "bez_adresy": 0,
+   "z_oznakamy": 8159,
+   "bez_oznak": 95427,
+   "skorocheni": 804,
+   "neprydatnyi_tekst": 1,
+   "bez_nomera": 41419
   },
   "2024": {
    "dokumentiv": 123749,
-   "z_tekstom": 99668,
+   "z_tekstom": 99666,
    "ne_zavantazheno": 0,
    "nemaie_failu": 0,
    "vylucheno": 24081,
    "z_nomerom": 58112,
    "par": 65221,
-   "nomeriv": 14537
+   "nomeriv": 14537,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 91895,
+   "bez_adresy": 0,
+   "z_oznakamy": 7771,
+   "bez_oznak": 91895,
+   "skorocheni": 835,
+   "neprydatnyi_tekst": 2,
+   "bez_nomera": 41554
   },
   "2025": {
    "dokumentiv": 120094,
-   "z_tekstom": 94354,
+   "z_tekstom": 94352,
    "ne_zavantazheno": 0,
    "nemaie_failu": 8,
    "vylucheno": 25732,
-   "z_nomerom": 58599,
-   "par": 66249,
-   "nomeriv": 14243
+   "z_nomerom": 58598,
+   "par": 66248,
+   "nomeriv": 14243,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 87133,
+   "bez_adresy": 0,
+   "z_oznakamy": 7219,
+   "bez_oznak": 87133,
+   "skorocheni": 800,
+   "neprydatnyi_tekst": 2,
+   "bez_nomera": 35754
   },
   "2026": {
    "dokumentiv": 101677,
-   "z_tekstom": 83828,
+   "z_tekstom": 83827,
    "ne_zavantazheno": 3,
    "nemaie_failu": 0,
    "vylucheno": 17846,
    "z_nomerom": 51932,
-   "par": 59229,
-   "nomeriv": 13474
+   "par": 59228,
+   "nomeriv": 13474,
+   "bez_vidbytka": 0,
+   "bez_hesha_tekstu": 77391,
+   "bez_adresy": 0,
+   "z_oznakamy": 6436,
+   "bez_oznak": 77391,
+   "skorocheni": 710,
+   "neprydatnyi_tekst": 1,
+   "bez_nomera": 31895
   }
  },
  "lantsiuh": "",
+ "vidbytky_vid": "2026-12-20",
+ "zvirka_vmistu": {
+  "chastka": 13,
+  "ostannia": "2026-12-20",
+  "tyzhden": 51,
+  "perevireno": 60465,
+  "zmineno_vmist": 0
+ },
+ "kliuch_versiia": 2,
+ "prychyny_zmin": {
+  "змінено метадані (номер справи, дата) — реліз без відбитків": 2169,
+  "щотижнева звірка вмісту": 60465,
+  "повтор 404": 7049,
+  "повтор невдалого завантаження": 4
+ },
+ "ne_v_metadanykh": 0,
  "files": {
   "dok_2018.parquet": {
-   "bytes": 611963,
-   "sha256": "98fc18e2645ae3a2e0e0fc5f7e20e62c3bcea70b0fa2c4d64e2a0414db0ca9da"
+   "bytes": 2425770,
+   "sha256": "9c29106eb462dec709e6bd33ad8e4a33d2d3541ca67ba1d2dad52575617fa707"
   },
   "dok_2019.parquet": {
-   "bytes": 751786,
-   "sha256": "7d4191aa517d0c3a3313bef5549bb979c6b548dc7ffa4f290b3686f9693a5b3c"
+   "bytes": 2863972,
+   "sha256": "e0e1e0dd00f50517196d42b8acdc1d688aea25e436caa026b517275c40e4e4e6"
   },
   "dok_2020.parquet": {
-   "bytes": 743979,
-   "sha256": "edeb6670d189e226b933c1635f5ceba43d12b86b0117e195eecd88164b777151"
+   "bytes": 2941393,
+   "sha256": "aebed0e19b421c9a8d852643c4b6b69d3ba8035dbda76d7a9268e168695059f0"
   },
   "dok_2021.parquet": {
-   "bytes": 794331,
-   "sha256": "333f7f63764a1854c556af7b483463a0f20f5b5ce0462ff5593bc07b9f3bc911"
+   "bytes": 3158467,
+   "sha256": "52fd3819a81712f7ce1eb7830cd471bac444a223fce2c8509c097c3e636c35b7"
   },
   "dok_2022.parquet": {
-   "bytes": 528263,
-   "sha256": "e7cb536b4937fa2e6836b5c0e92292cbe490a8482d77fe386bd48af8d307960d"
+   "bytes": 2081213,
+   "sha256": "d90c2dd9b2785261368adf4a667954ca054d4473edde29973f76eab431226eb3"
   },
   "dok_2023.parquet": {
-   "bytes": 807847,
-   "sha256": "ac8a638bda55eff5d2f5ab67f5a32ff899d1930062515135fa652cba5ec67367"
+   "bytes": 3226806,
+   "sha256": "f28ba80b99a977585013ee2efe7fbbba42473d67ad402322be16f77da7287278"
   },
   "dok_2024.parquet": {
-   "bytes": 788337,
-   "sha256": "6f95a3444cf5274d38c4e878d834b498ed32b1a4eac401912c1823b230de728c"
+   "bytes": 3181613,
+   "sha256": "04d2f49648e4b105606b5b9109a4bfa02de9fe90f4072def97e2ff9d8a71e4c0"
   },
   "dok_2025.parquet": {
-   "bytes": 761390,
-   "sha256": "977f453e8c56b6fe97337d8bd8f18b7525d5e69a26c17f5f87de20229c01dba7"
+   "bytes": 3086004,
+   "sha256": "526fe3996f4b1643294b63eee601707d9f70b97bb117516c532e87bdb887f8f4"
   },
   "dok_2026.parquet": {
-   "bytes": 653797,
-   "sha256": "fb2c8f2bf8654cd3a5fcf82a35a1db2193d48f4001ff54133e305c64796c8854"
+   "bytes": 2617457,
+   "sha256": "554a93f03743e329df12e534445faed088ce82a23f3741d5dbf160a1ffa300d9"
   },
   "opysky_2018.parquet": {
-   "bytes": 42041,
-   "sha256": "cebeb1fd897dc7fd913ff4633872dbd8ba19457b350fa9f21acc16f0da90207e"
+   "bytes": 42046,
+   "sha256": "38ba8a4bd487429235fd83201c89a842deb89c4b02546d26a3c74a0463d0908f"
   },
   "opysky_2019.parquet": {
-   "bytes": 56018,
-   "sha256": "977eef47363f1192a00e0955e0938397c5073cd5898f18f0353fbe2b34470f7d"
+   "bytes": 56060,
+   "sha256": "7de519aea0560f6bce3604f7bbb5b1968f0a0ea72dea9289029c7b586ad36061"
   },
   "opysky_2020.parquet": {
    "bytes": 60554,
    "sha256": "1d850408a0ce3e747777c68016f678b1c82e7d18623bf236d18ece05caa63f9d"
   },
   "opysky_2021.parquet": {
-   "bytes": 59363,
-   "sha256": "0953fb38efbc325d2168e9cd0c372b9cea641d4651fc1550b000e90da40f44d1"
+   "bytes": 59461,
+   "sha256": "10a41d01bdc157b0a7279611d905bacb7a8ec021c498c94f48021cfe0ee9c9be"
   },
   "opysky_2022.parquet": {
    "bytes": 40108,
@@ -181,52 +269,52 @@
    "sha256": "7719a47328fb78db3fa5e4e9f9c6cab587793861846d2e37c71af3c3a3546282"
   },
   "opysky_2025.parquet": {
-   "bytes": 43070,
-   "sha256": "4ee59efc4128e7c727e5eaae32d7a476e3dde06bb92f106dde27972f84f44afe"
+   "bytes": 43108,
+   "sha256": "c14d0451e39a550eac2f83e3a3eafed27cc4365e44d5fee1f2d6764833cd065f"
   },
   "opysky_2026.parquet": {
-   "bytes": 32240,
-   "sha256": "35efc501f3f06f40733318c4ea2a6981ec4104a52cafa1eb97a1082c6f9bb710"
+   "bytes": 32277,
+   "sha256": "5e832c8af4e2a328e9d0f3502a2135a66304b86d9772785aad0b011d8c602e24"
   },
   "pary_2018.parquet": {
-   "bytes": 545713,
-   "sha256": "46b81a886002aa9eeb2bd7021c24542c15af0039a7bf80c37bd1d51ca37a6aeb"
+   "bytes": 549244,
+   "sha256": "3fdda0a03a4ba806494796863b18624b7e691f7ccc1ea6614fe8840f1cda600e"
   },
   "pary_2019.parquet": {
-   "bytes": 659649,
-   "sha256": "75a20739a62c090dcaca387ab941432fa596dd265a4628e957bc4cfaa5c05516"
+   "bytes": 663554,
+   "sha256": "10559b78f8174310fbf215b37ae0f9d7a9efc130dad8ed6ce5d86caf4f433334"
   },
   "pary_2020.parquet": {
-   "bytes": 701758,
-   "sha256": "f9db957ec25dc4634dfedc88fbefaf0ffd90be20812b2c6513ac127739129e6b"
+   "bytes": 705965,
+   "sha256": "b96215823d7d10c559074f335170a8925d14db22803f54d9f114f49fd59a25ab"
   },
   "pary_2021.parquet": {
-   "bytes": 764531,
-   "sha256": "acadfd119393aeaefbd794ba1d0adcf15005d8392f0ae77c05338813838450d7"
+   "bytes": 768214,
+   "sha256": "a41498c5f7f23c9a5f4fb6dc42e50e55b2fb7439db6010c9fe782c33f431d56d"
   },
   "pary_2022.parquet": {
-   "bytes": 596226,
-   "sha256": "e5b3016ecefef4e574971e8f1d58584277be25f3719cfa988ea41df1eaad8daf"
+   "bytes": 599899,
+   "sha256": "3eb30a56dfc87f75a75d7f854eb5bec379614dc5525d10e648328ddf34d916f8"
   },
   "pary_2023.parquet": {
-   "bytes": 881582,
-   "sha256": "79f20ed1b147518fb2a6dc14345c75c18986d2b259c79c0c1eb7a1f09ba283e4"
+   "bytes": 887156,
+   "sha256": "a0d1f44d1038908c421036bd0d96f743a6938f71cefa0b9a71b13714c7195c92"
   },
   "pary_2024.parquet": {
-   "bytes": 834308,
-   "sha256": "d4a05686238593327a439e8f3a0cee2343420c478a8d7bfa3dd915022e78d348"
+   "bytes": 839444,
+   "sha256": "b2a6ed510ad871ebfc324af881eab7c0c80ad0a3ea624495a2083aa83017fe82"
   },
   "pary_2025.parquet": {
-   "bytes": 833760,
-   "sha256": "823c30dc7c793293730d36f33284d411d4b9ed32c5aabbf5aa75d9d45b896538"
+   "bytes": 838951,
+   "sha256": "ae36edd3db37795a9212b89852f744b94cf7b65586f28c04ea865b1319a1e852"
   },
   "pary_2026.parquet": {
-   "bytes": 741380,
-   "sha256": "9cfeea5225b3fa5636f192db1c32389e848f39f5b776a7ec86afd5136bc58b39"
+   "bytes": 746364,
+   "sha256": "4865a2701f2c5ad7f5d420b53682a6921866b90a03c10457da53e3c55e697a04"
   },
   "erdr.json": {
-   "bytes": 8094,
-   "sha256": "5fd66c3826cb5b19a998c9dbd5dc0ef94e6d0e870b63c457ebb52a9b44849437"
+   "bytes": 10386,
+   "sha256": "acacad4117118e2eea30123bf3f777b4305f6739ad0eebbbcd43255a8a587c1b"
   }
  }
 }
