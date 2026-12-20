@@ -9,10 +9,10 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-20T09:22",
-   "zibrano_utc": 1797751379,
-   "edrsr_indeks": "1.0.1",
-   "edrsr": "4.2.1",
+   "zibrano": "2026-12-20T10:07",
+   "zibrano_utc": 1797754021,
+   "edrsr_indeks": "1.0.2",
+   "edrsr": "4.3.0",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
@@ -47,8 +47,8 @@
     "2026-12-17"
    ],
    "dzherela": {
-    "2025": "data.gov.ua, набір оновлено 2026-12-18",
-    "2026": "data.gov.ua, набір оновлено 2026-12-18"
+    "2025": "data.gov.ua, архів оновлено 2026-12-18",
+    "2026": "data.gov.ua, архів оновлено 2026-12-18"
    },
    "kilkist": {
     "2025": 8864991,
@@ -1118,15 +1118,34 @@
      "size": 2199700
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "0a9f461823883944823092837d730d758f5208df224db2db55416a583f74f006",
-     "size": 3027899
+     "sha256": "8fbf1d4289abf76d9371ad9f9008af46adb4333c9e4bc3cc7d7b228d619d4409",
+     "size": 3015575
     }
    },
    "poperedzhennia": [
-    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
+    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
+    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
    ],
-   "tag": "p-20261220-0922"
+   "zbirach_git": "a1682c182477c43800dec90502364dfe6ad2e3c7",
+   "skrypty_sha256": {
+    "edrsr_indeks.py": "db4784c2e114b4c8936e090bd7a6dbe08121f2d14a8bd16f7bad69a2c5a0a9d6",
+    "edrsr.py": "82ca512322cbd7b92f65aeb9d56da24a0f177b5f0072f786be6256527d19faad"
+   },
+   "zalezhnosti": {
+    "python": "3.12.16",
+    "duckdb": "2.0.1",
+    "striprtf": "0.0.35",
+    "openpyxl": "3.1.5",
+    "pypdf": "6.17.0"
+   },
+   "porozhni": [],
+   "doc_bloky": [
+    248,
+    284
+   ],
+   "novi_vid": "2026-11-20",
+   "novi_do": "2026-12-17",
+   "tag": "p-20261220-1007"
   },
   "arkhiv": {
    "format": 1,
@@ -3169,5 +3188,5 @@
    "tag": "a-20261214-0226"
   }
  },
- "onovleno": "2026-12-20T09:28"
+ "onovleno": "2026-12-20T10:12"
 }
