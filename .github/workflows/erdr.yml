@@ -23,12 +23,11 @@ on:
         description: 'Для zbir: роки ухвалення, групи через ; (напр. 2018-2019;2020-2021) — кожна група окремим запуском'
         type: string
         default: ''
-permissions:
-  contents: write
-  actions: write
+permissions: {}              # права — лише на рівні завдань (аудит ЄДРСР № 31)
 jobs:
   umova:
     runs-on: ubuntu-latest
+    permissions: {}            # читає лише публічний erdr_meta.json
     outputs:
       run: ${{ steps.u.outputs.run }}
     steps:
@@ -46,6 +45,9 @@ jobs:
     needs: umova
     if: needs.umova.outputs.run == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write          # публікація релізу й erdr_meta.json
+      actions: write           # запуск наступної групи років (ланцюжок)
     timeout-minutes: 350
     concurrency:
       group: erdr              # erdr_meta.json оновлює по одній збірці
@@ -62,7 +64,7 @@ jobs:
           if [ "$REZHYM" = "zbir" ] && [ -z "$PERSHI" ]; then echo "::error::Для zbir задайте roky"; exit 1; fi
           echo "pershi=$PERSHI" >> "$GITHUB_OUTPUT"; echo "dali=$DALI" >> "$GITHUB_OUTPUT"
           echo "Режим: $REZHYM; роки: ${PERSHI:-усі (дорахунок)}; далі: ${DALI:-—}"
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0 (закріплено комітом — аудит ЄДРСР № 31)
         with:
           python-version: '3.12'
       - name: Скрипти і залежності
@@ -74,6 +76,38 @@ jobs:
           # версії закріплено (аудит ЄДРСР № 31): оновлювати свідомо, разом із тестами edrsr-tool
           python -m pip install -q duckdb==2.0.1 striprtf==0.0.35 openpyxl==3.1.5 pypdf==6.17.0
           python -m pip freeze | grep -iE '^(duckdb|striprtf|openpyxl|pypdf)=='
+      - name: Журнал тестів коміту збирача
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ steps.kod.outputs.sha }}
+        run: |
+          # аудит ЄДРСР № 31: результат «Тести edrsr.py» для цього коміту edrsr-tool — в опис релізу (testy_zbiracha);
+          # тести впали — збірку зупинено; ще тривають чи запуску немає — попередження, збірка йде з цією позначкою
+          J=$(curl -sfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/viacheslavpleskach-cpu/edrsr-tool/actions/runs?head_sha=$SHA&per_page=30" || true)
+          T=$(printf '%s' "$J" | SHA="$SHA" python3 -c '
+          import json, os, sys
+          try:
+              runs = [r for r in json.load(sys.stdin).get("workflow_runs", []) if r.get("name") == "Тести edrsr.py"]
+          except ValueError:
+              runs = None
+          if runs is None:
+              d = {"rezultat": "невідомо (API не відповів)"}
+          elif not runs:
+              d = {"rezultat": "немає запуску"}
+          else:
+              r = runs[0]
+              d = {"protses": r["name"], "rezultat": r.get("conclusion") or r.get("status"), "zapusk": r.get("html_url")}
+          d["sha"] = os.environ["SHA"]
+          print(json.dumps(d, ensure_ascii=False))')
+          echo "Тести збирача: $T"
+          echo "EDRSR_TESTY_ZBIRACHA=$T" >> "$GITHUB_ENV"
+          case "$T" in
+            *'"rezultat": "success"'*) ;;
+            *'"rezultat": "failure"'*|*'"rezultat": "cancelled"'*|*'"rezultat": "timed_out"'*)
+              echo "::error::Тести edrsr.py для коміту $SHA не пройшли — збірку зупинено"; exit 1 ;;
+            *) echo "::warning::Тести edrsr.py для коміту $SHA не підтверджено — збірка з позначкою в описі релізу" ;;
+          esac
       - name: Збір
         run: |
           T="$RUNNER_TEMP/edrsr-tool/erdr_indeks.py"
