@@ -9,10 +9,10 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-20T15:35",
-   "zibrano_utc": 1797773732,
-   "edrsr_indeks": "1.1.0",
-   "edrsr": "4.6.0",
+   "zibrano": "2026-12-20T19:32",
+   "zibrano_utc": 1797787934,
+   "edrsr_indeks": "1.3.0",
+   "edrsr": "4.6.2",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
@@ -1119,18 +1119,18 @@
      "size": 2199700
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "99630fc7a0c7f3754d10d35a1405c9652c77be03047759d517c7da920c19db6a",
-     "size": 3015826
+     "sha256": "5e4465b2146cf583e06be4ab84d7b392f7803aa9e3debe3fbcb4ebb85ab9ab53",
+     "size": 3021743
     }
    },
    "poperedzhennia": [
     "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
     "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
    ],
-   "zbirach_git": "8d7225368f86f43d0ad4349a067281289eec49fd",
+   "zbirach_git": "2ea9183500c3dccc0912d8532aa372bce6a8396e",
    "skrypty_sha256": {
-    "edrsr_indeks.py": "eb636398c0f026b1b58c64b3c051eea0b3932813b049d9384e22a808a9d33ab1",
-    "edrsr.py": "8f8ffcb6c13ac6c07d3c7d9627c3f03da80723998d9f9480bbcfcbf8e99a1a0f"
+    "edrsr_indeks.py": "7ae32f7d02b1c6d295277ecece1a5e5aa246479e0189d50d701084c91ccfbf7e",
+    "edrsr.py": "c462c49c7e0377b95ed2e29b4432e305ba41c66afe76d4f0f7973bedffdd35b0"
    },
    "zalezhnosti": {
     "python": "3.12.16",
@@ -1139,6 +1139,13 @@
     "openpyxl": "3.1.5",
     "pypdf": "6.17.0"
    },
+   "testy_zbiracha": {
+    "protses": "Тести edrsr.py",
+    "rezultat": "success",
+    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50656824147",
+    "sha": "2ea9183500c3dccc0912d8532aa372bce6a8396e"
+   },
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50656968306",
    "porozhni": [],
    "doc_bloky": [
     248,
@@ -1146,7 +1153,7 @@
    ],
    "novi_vid": "2026-11-20",
    "novi_do": "2026-12-17",
-   "tag": "p-20261220-1535"
+   "tag": "p-20261220-1932"
   },
   "arkhiv": {
    "format": 1,
@@ -3229,5 +3236,5 @@
    "tag": "a-20261220-1708"
   }
  },
- "onovleno": "2026-12-20T17:24"
+ "onovleno": "2026-12-20T19:38"
 }
