@@ -9,10 +9,10 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-20T10:07",
-   "zibrano_utc": 1797754021,
-   "edrsr_indeks": "1.0.2",
-   "edrsr": "4.3.0",
+   "zibrano": "2026-12-20T15:35",
+   "zibrano_utc": 1797773732,
+   "edrsr_indeks": "1.1.0",
+   "edrsr": "4.6.0",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
@@ -50,6 +50,7 @@
     "2025": "data.gov.ua, архів оновлено 2026-12-18",
     "2026": "data.gov.ua, архів оновлено 2026-12-18"
    },
+   "kliuch_versiia": 2,
    "kilkist": {
     "2025": 8864991,
     "2026": 9322880
@@ -74,8 +75,8 @@
      "size": 81413
     },
     "doc_0248.parquet": {
-     "sha256": "64dbeb31315359fd0d2ac69dd9094f7d8c7b1bd8ec016c257ade40727530385c",
-     "size": 1527626
+     "sha256": "a64c2fc4b1f057083e1289f49795e0b4a99b94437b19c1ed0e795173929e2ee5",
+     "size": 1527613
     },
     "doc_0249.parquet": {
      "sha256": "77e2246a48723a598195d430678d00294119ca9f0e28ec80dc662828b069549d",
@@ -178,16 +179,16 @@
      "size": 2355320
     },
     "doc_0274.parquet": {
-     "sha256": "bfd0f7c22f0bff8133bd6a22048046fac6a2c1e55756727fab1115bb8f27c59b",
-     "size": 2345982
+     "sha256": "ddd404cd6fed69f64e6cc8f64ba00add441ec9a98a85b5f9c4c7d76fc4ffb20e",
+     "size": 2345966
     },
     "doc_0275.parquet": {
-     "sha256": "6098f4c32d442cde9f3cb4b1a4b978fc33790213ab2381032d41353c62f4387a",
-     "size": 2345688
+     "sha256": "8cc27bc0d5d558c87eec3750a0513210fdfdb31a26bca26b456217bfc63b7e80",
+     "size": 2345701
     },
     "doc_0276.parquet": {
-     "sha256": "57c9ee90911bd47048c079755953d77b3924648a60b1d463f5f0e6752d3137f2",
-     "size": 2317536
+     "sha256": "03196fe43328ed34147941dbcb8188ead7c7229a118ae392e90933a4e077d7e8",
+     "size": 2317484
     },
     "doc_0277.parquet": {
      "sha256": "b2ed5def1e64f9337fa8aa83d997768c5bc02b1203736883971053affa9588e6",
@@ -210,16 +211,16 @@
      "size": 2299460
     },
     "doc_0282.parquet": {
-     "sha256": "b08f2c36f5dd91960bac39be09e5cace53f052d7f8bc00510a3adf22652f47bc",
-     "size": 2381042
+     "sha256": "90528c225ddebfa95fa4fac6df2981bc0debc08974922bc58a20a09699edea6b",
+     "size": 2381030
     },
     "doc_0283.parquet": {
      "sha256": "e10b35843bfacd5e85df50c13595a44866c63c0efa5763cc892908586d6c65a0",
      "size": 2387760
     },
     "doc_0284.parquet": {
-     "sha256": "10615a672a641022c2837696ca95cc7b952f12f45d47d8d8e08809599c49e397",
-     "size": 2178636
+     "sha256": "816a7f619bfd2c21639f967134f5d61748a34a8201890e83d1c38302a214a363",
+     "size": 2178628
     },
     "instances.csv": {
      "sha256": "dc2acd9c80472b905abc6b1d98561b5d7ae0b2f8c9130155fd18e12dc26d0173",
@@ -310,8 +311,8 @@
      "size": 602023
     },
     "novi_2026-12-09.parquet": {
-     "sha256": "e289bce905c536aae8b888ae414098168df4761c7b8d47bcea07d8fdd8d9b2bb",
-     "size": 1444039
+     "sha256": "c65ff3b460f0312ab713b41007d515278cccc27d50c0b0084a0576a7d1df4dce",
+     "size": 1444010
     },
     "novi_2026-12-10.parquet": {
      "sha256": "995db9b90796e9b2bca002fa237ca3b77725f6aebe61260802dc885f362c340c",
@@ -510,16 +511,16 @@
      "size": 4988502
     },
     "sprava_040.parquet": {
-     "sha256": "8da19d12af25128cc5a345d57f36ed4ecaa9e7539a02103b613042a547e86a65",
-     "size": 5041115
+     "sha256": "d8f3b8d2b330e0e8a57d3f8176efb93bb9564767443783fdc50bc31af7d8079a",
+     "size": 5042162
     },
     "sprava_041.parquet": {
      "sha256": "5cfbad2f26320e085e8c5ac9eaaa1f1aad2ea3fa77aa7f6f490b2a27b9d9d864",
      "size": 4957809
     },
     "sprava_042.parquet": {
-     "sha256": "592822a8d12ab8f60f4fce174245ce79825eff3791c8f96d2ef436fa6fda0568",
-     "size": 5026610
+     "sha256": "0b4118fe92e6d6d88377d247518e4601db25f7379871fb29ffd049c7a0eaeba2",
+     "size": 5025044
     },
     "sprava_043.parquet": {
      "sha256": "60bb5d69de62539d8afd04cbe2ad134ad0852c9ba15cf650a5b0bd8bc3a96592",
@@ -574,8 +575,8 @@
      "size": 4971435
     },
     "sprava_056.parquet": {
-     "sha256": "66d0f0e2e1cfdea27bceb2e0ab52e1225ed6134b1b43befcaa59fbdac51422a4",
-     "size": 5070960
+     "sha256": "a29acff73de78320db54ce6f209866b2ee106d46299b51e137644e07e8636082",
+     "size": 5071452
     },
     "sprava_057.parquet": {
      "sha256": "87aff8ce57d5988ab21480ab5394eebce3145349bb17ecf8c936a31c300ecff6",
@@ -642,8 +643,8 @@
      "size": 4944723
     },
     "sprava_073.parquet": {
-     "sha256": "1185d1a221a917efb2d797f3e37ed125e0284dbff5d0fef39b703e4898d3f026",
-     "size": 5034984
+     "sha256": "438c0e87bf02a3f10df49a4e8d26d7160c84b4dfb10f5e4fb8bbc24cba0438d3",
+     "size": 5035152
     },
     "sprava_074.parquet": {
      "sha256": "e1cdb0b336e2ae8fac57b17a516703ad2bf3eec65879312cf983aec6966f09ef",
@@ -662,8 +663,8 @@
      "size": 4965657
     },
     "sprava_078.parquet": {
-     "sha256": "0c4d8519ef750c616ecc610ca7949d5b5b899b4970168a5185c757aafb4e2d38",
-     "size": 5014427
+     "sha256": "b34982a65af4416b144248a4e0cfc83550ce1787e99cb36780dffffc094f9923",
+     "size": 5015212
     },
     "sprava_079.parquet": {
      "sha256": "06740a7cf9ab9efb9fa95f9fa2b1a3a35a2a48f19b3044a125b7985f87340f1a",
@@ -678,8 +679,8 @@
      "size": 5021150
     },
     "sprava_082.parquet": {
-     "sha256": "4e572fbf3b604595cf68adac4751fc6dde2eca7232fedfd04d037f2242a78a5f",
-     "size": 5545519
+     "sha256": "3b748d3dd9176258a5c92d82ef60b724b62e0d3ce77851297c424c9edf973f16",
+     "size": 5545154
     },
     "sprava_083.parquet": {
      "sha256": "485e45b716b82db18a55a9b25ad75116b24a1d6c0642be95b769401d3f5b7ef4",
@@ -690,8 +691,8 @@
      "size": 4997550
     },
     "sprava_085.parquet": {
-     "sha256": "77c496f0dd277731ca215f6d9344f2045312169978c550cce65612c9e38ae3e9",
-     "size": 5013627
+     "sha256": "1bf4cff42c1991ac0c73606ac3030220eba0959a30e928a838f098eb9c83bb5d",
+     "size": 5014400
     },
     "sprava_086.parquet": {
      "sha256": "d1fc37cebabdc2e6a1574ec7016a5760246b3537fd1eb47513e027054f56d041",
@@ -854,8 +855,8 @@
      "size": 4966505
     },
     "sprava_126.parquet": {
-     "sha256": "64951bd8f1d51b35c8d444a17529c079e6aec7164d867d525ba2e2140f025392",
-     "size": 4975865
+     "sha256": "6853f2e951cf032403849770e5d79e251279807ae159751add77eb002ce9b0c2",
+     "size": 4975480
     },
     "sprava_127.parquet": {
      "sha256": "41d2fddf5c73bc676cab228376a9359967de53db24935239c406970b056a2a47",
@@ -874,8 +875,8 @@
      "size": 6476882
     },
     "sud_03.parquet": {
-     "sha256": "9c5750d927c06282e936918def1447c2a79b262f1d118040282f833261354390",
-     "size": 7982583
+     "sha256": "c698f7f27f43131927218d0e18f05aa0e55f210c5331129c4d7d7e5e2f00766a",
+     "size": 7982547
     },
     "sud_04.parquet": {
      "sha256": "3001aac628092bd1046c9eb733e0abf0d9f2ab4961418e6da529e9ab6788b4b2",
@@ -906,8 +907,8 @@
      "size": 9969342
     },
     "sud_11.parquet": {
-     "sha256": "297ce85866bbcc00a2bcf3156e14edab8ab7c8fdbfb8b98fb36f5dd7c4df6aee",
-     "size": 11659741
+     "sha256": "a47ce4e680f0119950b1c3f2623116b468e5fa53bf2afc5119cfcee2430ad685",
+     "size": 11659704
     },
     "sud_12.parquet": {
      "sha256": "b30832e42aa502d49ce46f34280a7852b6e812d2a09e4f294bdaefed5d1ebd00",
@@ -966,8 +967,8 @@
      "size": 6713008
     },
     "sud_26.parquet": {
-     "sha256": "9a1d7d165a17fcb742a462bfee66385120c11e86026aec28544f701883a834e6",
-     "size": 11173575
+     "sha256": "ef297a1a3d94f796c9a41d63e578451f3697eaa247e60c1672669490b5a47425",
+     "size": 11173562
     },
     "sud_27.parquet": {
      "sha256": "4619efd3105d2151467ef4817088cc483259a7a77e4cf6c5a620eac9bbda5125",
@@ -1022,8 +1023,8 @@
      "size": 4335905
     },
     "sud_40.parquet": {
-     "sha256": "1ed828b705a234e7bcbd5d59b2dae432bff34eff3d91d56a82e79db1cac26b0b",
-     "size": 14416119
+     "sha256": "1da023d3765c3b8f02e7bae71d187a75f43ce962433fd58c441eb56da4de536d",
+     "size": 14416099
     },
     "sud_41.parquet": {
      "sha256": "bfb59c3d65844f5e5c1f9bcaf82227d246e2413072ec0d972cd64350d847191e",
@@ -1118,18 +1119,18 @@
      "size": 2199700
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "8fbf1d4289abf76d9371ad9f9008af46adb4333c9e4bc3cc7d7b228d619d4409",
-     "size": 3015575
+     "sha256": "99630fc7a0c7f3754d10d35a1405c9652c77be03047759d517c7da920c19db6a",
+     "size": 3015826
     }
    },
    "poperedzhennia": [
-    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
+    "[2026] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
+    "[2025] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
    ],
-   "zbirach_git": "a1682c182477c43800dec90502364dfe6ad2e3c7",
+   "zbirach_git": "8d7225368f86f43d0ad4349a067281289eec49fd",
    "skrypty_sha256": {
-    "edrsr_indeks.py": "db4784c2e114b4c8936e090bd7a6dbe08121f2d14a8bd16f7bad69a2c5a0a9d6",
-    "edrsr.py": "82ca512322cbd7b92f65aeb9d56da24a0f177b5f0072f786be6256527d19faad"
+    "edrsr_indeks.py": "eb636398c0f026b1b58c64b3c051eea0b3932813b049d9384e22a808a9d33ab1",
+    "edrsr.py": "8f8ffcb6c13ac6c07d3c7d9627c3f03da80723998d9f9480bbcfcbf8e99a1a0f"
    },
    "zalezhnosti": {
     "python": "3.12.16",
@@ -1145,7 +1146,7 @@
    ],
    "novi_vid": "2026-11-20",
    "novi_do": "2026-12-17",
-   "tag": "p-20261220-1007"
+   "tag": "p-20261220-1535"
   },
   "arkhiv": {
    "format": 1,
@@ -3188,5 +3189,5 @@
    "tag": "a-20261214-0226"
   }
  },
- "onovleno": "2026-12-20T10:12"
+ "onovleno": "2026-12-20T15:42"
 }
