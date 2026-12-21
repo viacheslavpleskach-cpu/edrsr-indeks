@@ -77,18 +77,23 @@ jobs:
           python -m pip install -q duckdb==2.0.1 striprtf==0.0.35 openpyxl==3.1.5 pypdf==6.17.0
           python -m pip freeze | grep -iE '^(duckdb|striprtf|openpyxl|pypdf)=='
       - name: Журнал тестів коміту збирача
+        timeout-minutes: 25
         env:
           GH_TOKEN: ${{ github.token }}
           SHA: ${{ steps.kod.outputs.sha }}
         run: |
           # аудит ЄДРСР № 31: результат «Тести edrsr.py» для цього коміту edrsr-tool — в опис релізу (testy_zbiracha);
-          # тести впали — збірку зупинено; ще тривають чи запуску немає — попередження, збірка йде з цією позначкою
-          J=$(curl -sfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
-              "https://api.github.com/repos/viacheslavpleskach-cpu/edrsr-tool/actions/runs?head_sha=$SHA&per_page=30" || true)
-          T=$(printf '%s' "$J" | SHA="$SHA" python3 -c '
+          # тести впали — збірку зупинено; для випуску потрібен успіх тестів саме цього коміту
+          # № 49 (рецензія R3, рішення власника 21.12.2026): тести ще тривають, запуск ще не з'явився чи API не відповів —
+          # очікування до 20 хв з опитуванням раз на хвилину (EDRSR_TESTY_CHEKATY_HV, EDRSR_TESTY_PAUZA_S — для перевірки
+          # процесів), далі — зупинка збірки
+          FILTR='
           import json, os, sys
           try:
-              runs = [r for r in json.load(sys.stdin).get("workflow_runs", []) if r.get("name") == "Тести edrsr.py"]
+              runs = [r for r in json.load(sys.stdin).get("workflow_runs", []) if
+                      r.get("name") == "Тести edrsr.py" and r.get("head_sha") == os.environ["SHA"]
+                      and r.get("path") == ".github/workflows/testy.yml" and r.get("head_branch") == "main"
+                      and r.get("event") in ("push", "workflow_dispatch")]
           except ValueError:
               runs = None
           if runs is None:
@@ -96,17 +101,33 @@ jobs:
           elif not runs:
               d = {"rezultat": "немає запуску"}
           else:
-              r = runs[0]
-              d = {"protses": r["name"], "rezultat": r.get("conclusion") or r.get("status"), "zapusk": r.get("html_url")}
+              r = max(runs, key=lambda x: x["id"])
+              d = {"protses": r["name"], "rezultat": r.get("conclusion") if r.get("status") == "completed" else "незавершено", "zapusk": r.get("html_url")}
           d["sha"] = os.environ["SHA"]
-          print(json.dumps(d, ensure_ascii=False))')
+          print(json.dumps(d, ensure_ascii=False))'
+          CHEKATY_HV="${EDRSR_TESTY_CHEKATY_HV:-20}"
+          PAUZA_S="${EDRSR_TESTY_PAUZA_S:-60}"
+          for SPROBA in $(seq 0 "$CHEKATY_HV"); do
+            J=$(curl -sfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/viacheslavpleskach-cpu/edrsr-tool/actions/runs?head_sha=$SHA&per_page=30" || true)
+            T=$(printf '%s' "$J" | SHA="$SHA" python3 -c "$FILTR")
+            case "$T" in
+              *'"rezultat": "незавершено"'*|*'"rezultat": "немає запуску"'*|*'"rezultat": "невідомо (API не відповів)"'*)
+                if [ "$SPROBA" -lt "$CHEKATY_HV" ]; then
+                  echo "Тести збирача ще не підтверджено (опитування $((SPROBA + 1)) з $((CHEKATY_HV + 1))): $T — повтор через $PAUZA_S с"
+                  sleep "$PAUZA_S"
+                  continue
+                fi ;;
+            esac
+            break
+          done
           echo "Тести збирача: $T"
           echo "EDRSR_TESTY_ZBIRACHA=$T" >> "$GITHUB_ENV"
           case "$T" in
             *'"rezultat": "success"'*) ;;
             *'"rezultat": "failure"'*|*'"rezultat": "cancelled"'*|*'"rezultat": "timed_out"'*)
               echo "::error::Тести edrsr.py для коміту $SHA не пройшли — збірку зупинено"; exit 1 ;;
-            *) echo "::warning::Тести edrsr.py для коміту $SHA не підтверджено — збірка з позначкою в описі релізу" ;;
+            *) echo "::error::Тести edrsr.py для коміту $SHA не підтверджено за $CHEKATY_HV хв очікування — збірку зупинено"; exit 1 ;;
           esac
       - name: Збір
         run: |
