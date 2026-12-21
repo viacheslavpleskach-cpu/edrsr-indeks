@@ -9,8 +9,8 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-21T11:23",
-   "zibrano_utc": 1797845010,
+   "zibrano": "2026-12-21T19:01",
+   "zibrano_utc": 1797872467,
    "edrsr_indeks": "1.4.0",
    "edrsr": "4.8.0",
    "shardiv": 128,
@@ -1165,8 +1165,8 @@
      "size": 2205557
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "b58d92aa25b32233ef9d3099e506c19f89b779b79d3eff65f529ff7b62da7296",
-     "size": 3020552
+     "sha256": "3fdd5098e70a9c0ff5d68a8a7bba3af3a7808db05628af4deb49735b21ba86e1",
+     "size": 3018487
     }
    },
    "poperedzhennia": [],
@@ -1188,7 +1188,7 @@
     "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50768529367",
     "sha": "a034d719726be642eb898892e8bc680daaa60ccd"
    },
-   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50768579610",
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50852070079",
    "porozhni": [],
    "doc_bloky": [
     248,
@@ -1196,7 +1196,7 @@
    ],
    "novi_vid": "2026-11-21",
    "novi_do": "2026-12-20",
-   "tag": "p-20261221-1123"
+   "tag": "p-20261221-1901"
   },
   "arkhiv": {
    "format": 1,
@@ -3286,5 +3286,5 @@
    "tag": "a-20261221-1147"
   }
  },
- "onovleno": "2026-12-21T12:03"
+ "onovleno": "2026-12-21T19:08"
 }
