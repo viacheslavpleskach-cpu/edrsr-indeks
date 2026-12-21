@@ -9,8 +9,8 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-21T08:43",
-   "zibrano_utc": 1797835418,
+   "zibrano": "2026-12-21T09:23",
+   "zibrano_utc": 1797837797,
    "edrsr_indeks": "1.3.0",
    "edrsr": "4.7.0",
    "shardiv": 128,
@@ -1133,12 +1133,12 @@
      "size": 2205557
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "6241b10ecd9bfb5576616b67ea739e6f07c4b9767d502d851e92346a3e89fbc3",
-     "size": 3014297
+     "sha256": "15eef36bf6d9170025d10e6d7c268fb8170d5cb56e3c15441f7b7a241aef78ef",
+     "size": 3022783
     }
    },
    "poperedzhennia": [],
-   "zbirach_git": "4a76f890cd1a60d583ac96a6606a878b55456bdd",
+   "zbirach_git": "b1649549cd84a5aafbca765a96dd7766ccde2670",
    "skrypty_sha256": {
     "edrsr_indeks.py": "7ae32f7d02b1c6d295277ecece1a5e5aa246479e0189d50d701084c91ccfbf7e",
     "edrsr.py": "45126bd42c3e7802f19cc6182306d1885c20d8badc976e1749525f69579d191c"
@@ -1153,10 +1153,10 @@
    "testy_zbiracha": {
     "protses": "Тести edrsr.py",
     "rezultat": "success",
-    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50740088480",
-    "sha": "4a76f890cd1a60d583ac96a6606a878b55456bdd"
+    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50749602735",
+    "sha": "b1649549cd84a5aafbca765a96dd7766ccde2670"
    },
-   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50744861654",
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50750291947",
    "porozhni": [],
    "doc_bloky": [
     248,
@@ -1164,7 +1164,7 @@
    ],
    "novi_vid": "2026-11-21",
    "novi_do": "2026-12-20",
-   "tag": "p-20261221-0843"
+   "tag": "p-20261221-0923"
   },
   "arkhiv": {
    "format": 1,
@@ -3247,5 +3247,5 @@
    "tag": "a-20261220-1708"
   }
  },
- "onovleno": "2026-12-21T08:49"
+ "onovleno": "2026-12-21T09:29"
 }
