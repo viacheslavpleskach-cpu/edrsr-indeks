@@ -107,15 +107,24 @@ jobs:
           print(json.dumps(d, ensure_ascii=False))'
           CHEKATY_HV="${EDRSR_TESTY_CHEKATY_HV:-20}"
           PAUZA_S="${EDRSR_TESTY_PAUZA_S:-60}"
+          clock_s() { python3 -c 'import time; print(int(time.monotonic()))'; }
+          DEADLINE=$(( $(clock_s) + CHEKATY_HV * 60 ))
+          expired() { echo "::error::Час очікування тестів вичерпано — збірку зупинено"; exit 1; }
           for SPROBA in $(seq 0 "$CHEKATY_HV"); do
-            J=$(curl -sfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
-                "https://api.github.com/repos/viacheslavpleskach-cpu/edrsr-tool/actions/runs?head_sha=$SHA&per_page=30" || true)
+            LEFT=$(( DEADLINE - $(clock_s) ))
+            [ "$LEFT" -gt 0 ] || expired
+            LIMIT=$(( LEFT < 30 ? LEFT : 30 ))
+            J=$(curl --connect-timeout 10 --max-time "$LIMIT" -sfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+                "https://api.github.com/repos/viacheslavpleskach-cpu/edrsr-tool/actions/runs?head_sha=$SHA&per_page=100") || J=""
             T=$(printf '%s' "$J" | SHA="$SHA" python3 -c "$FILTR")
+            LEFT=$(( DEADLINE - $(clock_s) ))
+            [ "$LEFT" -gt 0 ] || expired
             case "$T" in
               *'"rezultat": "незавершено"'*|*'"rezultat": "немає запуску"'*|*'"rezultat": "невідомо (API не відповів)"'*)
                 if [ "$SPROBA" -lt "$CHEKATY_HV" ]; then
-                  echo "Тести збирача ще не підтверджено (опитування $((SPROBA + 1)) з $((CHEKATY_HV + 1))): $T — повтор через $PAUZA_S с"
-                  sleep "$PAUZA_S"
+                  WAIT=$(( PAUZA_S < LEFT ? PAUZA_S : LEFT ))
+                  echo "Тести збирача ще не підтверджено (опитування $((SPROBA + 1)) з $((CHEKATY_HV + 1))): $T — повтор через $WAIT с"
+                  sleep "$WAIT"
                   continue
                 fi ;;
             esac
