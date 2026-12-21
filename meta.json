@@ -1222,15 +1222,14 @@
     2023,
     2024
    ],
-   "zibrano": "2026-12-20T17:08",
-   "zibrano_utc": 1797779317,
-   "edrsr_indeks": "1.2.0",
-   "edrsr": "4.6.2",
+   "zibrano": "2026-12-21T11:47",
+   "zibrano_utc": 1797846421,
+   "edrsr_indeks": "1.4.0",
+   "edrsr": "4.8.0",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
    "novi_dni": [
-    "2026-11-20",
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
@@ -1247,28 +1246,49 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
+   ],
+   "dni_dzherela": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18"
    ],
    "dzherela": {
-    "2006": "data.gov.ua, архів оновлено 2026-12-08",
-    "2007": "data.gov.ua, архів оновлено 2026-12-08",
-    "2008": "data.gov.ua, архів оновлено 2026-12-09",
-    "2009": "data.gov.ua, архів оновлено 2026-12-18",
-    "2010": "data.gov.ua, архів оновлено 2026-12-16",
-    "2011": "data.gov.ua, архів оновлено 2026-12-17",
+    "2006": "сайт ДСА (court.gov.ua/opendata, набір 11), архів оновлено 08.12.2026",
+    "2007": "сайт ДСА (court.gov.ua/opendata, набір 12), архів оновлено 08.12.2026",
+    "2008": "сайт ДСА (court.gov.ua/opendata, набір 13), архів оновлено 09.12.2026",
+    "2009": "сайт ДСА (court.gov.ua/opendata, набір 29), архів оновлено 21.12.2026",
+    "2010": "сайт ДСА (court.gov.ua/opendata, набір 24), архів оновлено 16.12.2026",
+    "2011": "сайт ДСА (court.gov.ua/opendata, набір 25), архів оновлено 21.12.2026",
     "2012": "data.gov.ua, архів оновлено 2026-12-09",
-    "2013": "data.gov.ua, архів оновлено 2026-12-11",
-    "2014": "data.gov.ua, архів оновлено 2026-12-17",
-    "2015": "data.gov.ua, архів оновлено 2026-12-18",
+    "2013": "сайт ДСА (court.gov.ua/opendata, набір 30), архів оновлено 11.12.2026",
+    "2014": "сайт ДСА (court.gov.ua/opendata, набір 31), архів оновлено 17.12.2026",
+    "2015": "сайт ДСА (court.gov.ua/opendata, набір 32), архів оновлено 21.12.2026",
     "2016": "data.gov.ua, архів оновлено 2026-12-09",
-    "2017": "data.gov.ua, архів оновлено 2026-12-17",
-    "2018": "data.gov.ua, архів оновлено 2026-12-17",
-    "2019": "data.gov.ua, архів оновлено 2026-12-18",
-    "2020": "data.gov.ua, архів оновлено 2026-12-18",
-    "2021": "data.gov.ua, архів оновлено 2026-12-18",
-    "2022": "data.gov.ua, архів оновлено 2026-12-17",
-    "2023": "data.gov.ua, архів оновлено 2026-12-18",
-    "2024": "data.gov.ua, архів оновлено 2026-12-17"
+    "2017": "сайт ДСА (court.gov.ua/opendata, набір 34), архів оновлено 17.12.2026",
+    "2018": "сайт ДСА (court.gov.ua/opendata, набір 160), архів оновлено 17.12.2026",
+    "2019": "сайт ДСА (court.gov.ua/opendata, набір 350), архів оновлено 18.12.2026",
+    "2020": "сайт ДСА (court.gov.ua/opendata, набір 541), архів оновлено 18.12.2026",
+    "2021": "сайт ДСА (court.gov.ua/opendata, набір 680), архів оновлено 18.12.2026",
+    "2022": "сайт ДСА (court.gov.ua/opendata, набір 763), архів оновлено 21.12.2026",
+    "2023": "сайт ДСА (court.gov.ua/opendata, набір 826), архів оновлено 18.12.2026",
+    "2024": "сайт ДСА (court.gov.ua/opendata, набір 829), архів оновлено 17.12.2026"
    },
    "kliuch_versiia": 2,
    "kilkist": {
@@ -2387,10 +2407,6 @@
      "sha256": "5d184462d8f3ef852e8a4a845dfca84a8d5d435316b67bce18ad731e64d77e90",
      "size": 163
     },
-    "novi_2026-11-20.parquet": {
-     "sha256": "a8919fcacb59480402a6c3bd52b0cd0a3bf83404fc3b955a7ca76001ec775fdc",
-     "size": 7664
-    },
     "novi_2026-11-23.parquet": {
      "sha256": "d3e0f74fe153d493c79334ce937819c15fd5c54582feceb8d244949b73c9603e",
      "size": 5759
@@ -2458,6 +2474,10 @@
     "novi_2026-12-17.parquet": {
      "sha256": "6983dd94080b5ff276939cb6ff44e33391855a759da7c108702804117c1e6105",
      "size": 2919
+    },
+    "novi_2026-12-18.parquet": {
+     "sha256": "5c61ab2d40e375c7d1cd13e1a241194f5578b757019df6ff4eb79a718c4fa13b",
+     "size": 3186
     },
     "regions.csv": {
      "sha256": "519cc61672167c5082a3d84b88bd3a66e627fc7db791a25a2dd50030d16c4745",
@@ -2608,8 +2628,8 @@
      "size": 36522581
     },
     "sprava_036.parquet": {
-     "sha256": "31c0decea2c279ef63d1051e786c4649ad9d964ea12d2d0ea1709331e4cb6e42",
-     "size": 36456170
+     "sha256": "2de94dc76c6429725f5dd7e576d6170977c3cc5db4c2c26953e5e1e766e4a779",
+     "size": 36456178
     },
     "sprava_037.parquet": {
      "sha256": "6922598cee84c2c6b0a4a83ab7f5f59c47e97de269afff8eaf270baa2ecb23fc",
@@ -2632,8 +2652,8 @@
      "size": 36448246
     },
     "sprava_042.parquet": {
-     "sha256": "6f92c7785587667be937b10824fbf2db7dcec6e8f01f98eaeb682a78b71ce474",
-     "size": 36255150
+     "sha256": "51321c7ff1b9bad0d86c08421b1d45a239a0cb097285b6eae5d83eb1852868a1",
+     "size": 36255162
     },
     "sprava_043.parquet": {
      "sha256": "6d6be00955c12a0cca73bb48127d73b90e449e783edfb2a80d7cca271244921b",
@@ -2680,16 +2700,16 @@
      "size": 36007063
     },
     "sprava_054.parquet": {
-     "sha256": "a71fcd795236467d1eb7e45e4cbacdb948d0008ef90bc76cc652443b36d640a4",
-     "size": 36004830
+     "sha256": "e4c4c7cce3568df2c75e4f9b73210f4cb36da1ca53bee62ba4956695c564fce9",
+     "size": 36004812
     },
     "sprava_055.parquet": {
      "sha256": "ccab0bb5d7226e8feafe5fbe6b90fc675546a483325da77e61115a2a8b82a998",
      "size": 36474709
     },
     "sprava_056.parquet": {
-     "sha256": "24e2f725c2218f72464cbd859588643936975dbfd01b8e2268dc92076bf5d42f",
-     "size": 36399424
+     "sha256": "c15eb2a9ddc0f1e8f75e66f9adb7f237e2aca44975d046e3f8103d752e2e378d",
+     "size": 36399571
     },
     "sprava_057.parquet": {
      "sha256": "5d50ff65afbaae045f96e1908089a130990459ae79c2bc56f96ac3c33efabc03",
@@ -2724,12 +2744,12 @@
      "size": 36257607
     },
     "sprava_065.parquet": {
-     "sha256": "a9a80976edcec7c61b9fb4e375568445ffc074b1a3682166e6ea317f49645706",
-     "size": 36610247
+     "sha256": "ef19e511b5c197ad26c3c452cd53a5236dc5b78bdd536a0440d1fc0dd16790c5",
+     "size": 36610251
     },
     "sprava_066.parquet": {
-     "sha256": "b553d7c12742fc694282804e1d4cfca13570eb26cb1a523d94500afbd9da4bb5",
-     "size": 36053059
+     "sha256": "64bc2b9fa7ba37506e5cf12be1aae07bdbe3cb125fe1edca8ac8cd848c622560",
+     "size": 36053081
     },
     "sprava_067.parquet": {
      "sha256": "606c5b30faa5e9ca70fd61eb0b4ade2c0232cd28280436cc4e9b21fbcd429aa9",
@@ -2832,8 +2852,8 @@
      "size": 36529087
     },
     "sprava_092.parquet": {
-     "sha256": "060e97d5977c6db55cec942660699e3971ff5ee991b449d8785d837c953d867b",
-     "size": 36325711
+     "sha256": "c26ec3d2209ec3dc1102f20c5532308eaac9e3fb18135a588195f031d53fc3a8",
+     "size": 36325714
     },
     "sprava_093.parquet": {
      "sha256": "9eee6493664acc7c1d65f00a1ca277440779e4bb188fa9037ff8c66092b9e248",
@@ -2860,8 +2880,8 @@
      "size": 36454041
     },
     "sprava_099.parquet": {
-     "sha256": "7a63b4a4517aa5c0424aed1fb0f1237571d962faf53ab3d072bd63b885458d6c",
-     "size": 36103099
+     "sha256": "ed890903f8d421811489fcc600681fd52045b132f1e96020fc40dd6664f4a5cd",
+     "size": 36102948
     },
     "sprava_100.parquet": {
      "sha256": "d87236d461ce5825cd6e4e4edbe990b925c59c1d5885ddeb1cc7aefd22084578",
@@ -2932,8 +2952,8 @@
      "size": 36275226
     },
     "sprava_117.parquet": {
-     "sha256": "dd8f0a6f80f66f87400bf1b597d7985f246e4a16ed562cb7018d93da017b1807",
-     "size": 36387788
+     "sha256": "bb4e4122a322e52bd153fd8f2531f475bc037fb4bfd0b5608a1b9b91aad73020",
+     "size": 36387807
     },
     "sprava_118.parquet": {
      "sha256": "7430a4146e13bb3ae648a0c84e685428e72d066a52dca0d2f26c2f0b41558e15",
@@ -3160,12 +3180,12 @@
      "size": 71837394
     },
     "sud_46.parquet": {
-     "sha256": "f6d73a0a85aa6299e0b255fb442836cebb1c9ae51a4aed1714e36ace96eb2a71",
-     "size": 137232561
+     "sha256": "e99e138ee66a9eb88d9fb08f1a92515f31b8f44d101187300327a4fc04874586",
+     "size": 137232516
     },
     "sud_47.parquet": {
-     "sha256": "707d47cddfd0bd82203fbc0c456ff0eb3482df482a6baf23de4a143fa148ef3d",
-     "size": 70241669
+     "sha256": "90b6ed770abbd18844e8a17359130e882a49f7ab7444e2e1766535ce8721cce6",
+     "size": 70241494
     },
     "sud_48.parquet": {
      "sha256": "a20e4fa3d4c17bd0faeab95b5416ff57bb4db8e0286d51ffdbef8fa8ce2efa29",
@@ -3232,35 +3252,15 @@
      "size": 18040736
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "87242c048ca784566b8d7c046d55f2309c784cc9914e43118fd53dccbadb916d",
-     "size": 31591506
+     "sha256": "a18a0386dbe6321960bf21f6c68796d0d56000f7e39b2c0aa71fd81bf748b8ce",
+     "size": 31637575
     }
    },
-   "poperedzhennia": [
-    "[2006] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2008] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2007] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2009] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2010] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2011] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2012] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2013] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2014] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2015] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2016] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2017] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2018] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2019] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2020] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2021] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2022] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2023] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)",
-    "[2024] сайт ДСА недоступний (сайт ДСА: HTTP Error 502: Bad Gateway) — беру архів із data.gov.ua (може бути застарілим)"
-   ],
-   "zbirach_git": "61a0f88625c88d2105d34749e88c07c78c333695",
+   "poperedzhennia": [],
+   "zbirach_git": "a034d719726be642eb898892e8bc680daaa60ccd",
    "skrypty_sha256": {
-    "edrsr_indeks.py": "aba9899dd0d9f27d471ecd95fd18bb10145b9c04573ed911b1d4dcbd9fc89aa8",
-    "edrsr.py": "c462c49c7e0377b95ed2e29b4432e305ba41c66afe76d4f0f7973bedffdd35b0"
+    "edrsr_indeks.py": "58a0b0b14d3e7d770df24281407d7a05a9d491bfb5ace70fe031e6cfe23da680",
+    "edrsr.py": "43819b669ef2d79229150dac76f58fe0970f5d665eafa77b8d443a28ea0cfb4e"
    },
    "zalezhnosti": {
     "python": "3.12.16",
@@ -3269,15 +3269,22 @@
     "openpyxl": "3.1.5",
     "pypdf": "6.17.0"
    },
+   "testy_zbiracha": {
+    "protses": "Тести edrsr.py",
+    "rezultat": "success",
+    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50768529367",
+    "sha": "a034d719726be642eb898892e8bc680daaa60ccd"
+   },
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50770550731",
    "porozhni": [],
    "doc_bloky": [
     0,
     248
    ],
-   "novi_vid": "2026-11-20",
-   "novi_do": "2026-12-17",
-   "tag": "a-20261220-1708"
+   "novi_vid": "2026-11-21",
+   "novi_do": "2026-12-18",
+   "tag": "a-20261221-1147"
   }
  },
- "onovleno": "2026-12-21T11:30"
+ "onovleno": "2026-12-21T12:03"
 }
