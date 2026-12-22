@@ -1,9 +1,9 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261222-1814",
- "zibrano": "2026-12-22T18:14",
- "perevireno": "2026-12-22T18:14",
+ "tag": "e-20261222-1817",
+ "zibrano": "2026-12-22T18:17",
+ "perevireno": "2026-12-22T18:17",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -196,13 +196,16 @@
   "zmineno_vmist": 0
  },
  "kliuch_versiia": 2,
+ "prychyny_zmin": {
+  "повтор невдалого завантаження": 4
+ },
  "testy_zbiracha": {
   "protses": "Тести edrsr.py",
   "rezultat": "success",
   "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51055807026",
   "sha": "d1a970c0bed66a072a11f8cc70c5426ebfa678b2"
  },
- "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51087344194",
+ "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51106936794",
  "zbirach_git": "d1a970c0bed66a072a11f8cc70c5426ebfa678b2",
  "zalezhnosti": {
   "python": "3.12.16",
@@ -215,6 +218,7 @@
   "erdr_indeks.py": "c746b1952257af1035bfc92da694aa9dc837771ce534c8edd9051e3d4d6da7b4",
   "edrsr.py": "7f0b6b607e0d0689ae0481fbe21444ee74501e7d42e43d888883a920d74bc780"
  },
+ "ne_v_metadanykh": 0,
  "files": {
   "dok_2018.parquet": {
    "bytes": 2260913,
@@ -325,8 +329,8 @@
    "sha256": "19ea00570cb566bacc606fafa1afb301da229224756972cb240bf94e3aece0a3"
   },
   "erdr.json": {
-   "bytes": 10393,
-   "sha256": "dac59654703f05e26aeaf6222ff8e3809adcb387ace3cda0cf18bfb66ab4db89"
+   "bytes": 10551,
+   "sha256": "e71e1c77713dd7c8ec52c7aac0812ad87bf5f659e145212ff567cd23f4885a4c"
   }
  }
 }
