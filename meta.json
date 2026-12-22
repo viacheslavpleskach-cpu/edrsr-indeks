@@ -9,10 +9,10 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-22T09:23",
-   "zibrano_utc": 1797924196,
+   "zibrano": "2026-12-22T17:10",
+   "zibrano_utc": 1797952213,
    "edrsr_indeks": "1.4.1",
-   "edrsr": "4.8.1",
+   "edrsr": "4.8.3",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
@@ -1165,15 +1165,15 @@
      "size": 2209308
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "3bfc946c09843a28f3134a2d110bbf16487272063d0ec8c81ab220c2cd9eac90",
-     "size": 3010500
+     "sha256": "2888bc6cd929ff11c401990fa74f369b32862cbd58387173291ba8b4eb3915ee",
+     "size": 3022107
     }
    },
    "poperedzhennia": [],
-   "zbirach_git": "d4147f58e9cdc37e81f69b88769fb188408709fe",
+   "zbirach_git": "d1a970c0bed66a072a11f8cc70c5426ebfa678b2",
    "skrypty_sha256": {
     "edrsr_indeks.py": "2e6df30b2ffd473307ef82970f8f2428d5c747b9abd7c6a604b47d1cb4344d76",
-    "edrsr.py": "ca2d68032dccab7e31dfdb482bd79c07101e8f4b5e151586d8bd345ec88939ab"
+    "edrsr.py": "7f0b6b607e0d0689ae0481fbe21444ee74501e7d42e43d888883a920d74bc780"
    },
    "zalezhnosti": {
     "python": "3.12.16",
@@ -1185,10 +1185,10 @@
    "testy_zbiracha": {
     "protses": "Тести edrsr.py",
     "rezultat": "success",
-    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/50995900564",
-    "sha": "d4147f58e9cdc37e81f69b88769fb188408709fe"
+    "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51055807026",
+    "sha": "d1a970c0bed66a072a11f8cc70c5426ebfa678b2"
    },
-   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/50999048152",
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51091032917",
    "porozhni": [],
    "doc_bloky": [
     248,
@@ -1196,7 +1196,7 @@
    ],
    "novi_vid": "2026-11-22",
    "novi_do": "2026-12-21",
-   "tag": "p-20261222-0923"
+   "tag": "p-20261222-1710"
   },
   "arkhiv": {
    "format": 1,
@@ -3286,5 +3286,5 @@
    "tag": "a-20261221-1147"
   }
  },
- "onovleno": "2026-12-22T09:29"
+ "onovleno": "2026-12-22T17:18"
 }
