@@ -7,6 +7,8 @@
 # Точний щоденний запуск дорахунку (10:00) — годинник NAS (sdi-nas rozklad.json, «erdr»); розклад нижче — запасний.
 # Дорахування без змін не публікує реліз, але оновлює поле perevireno в erdr_meta.json (erdr_indeks.py 1.2.0+, vidmitka),
 # щоб «Сторож Judex» бачив, що дорахування працює.
+# Вхід pereglianuty_nepidtverdzheni (лише вручну, типово вимкнений; erdr_indeks.py 1.11.0+) — разова дострокова звірка
+# документів зі зв'язком «не підтверджено»; щотижневої звірки не змінює.
 # Автор: В'ячеслав Плескач
 name: Збірка покажчика ЄРДР
 on:
@@ -23,6 +25,10 @@ on:
         description: 'Для zbir: роки ухвалення, групи через ; (напр. 2018-2019;2020-2021) — кожна група окремим запуском'
         type: string
         default: ''
+      pereglianuty_nepidtverdzheni:
+        description: 'Для dorakhunok: разово звірити й документи зі зв''язком «не підтверджено» (після зміни правил розбору)'
+        type: boolean
+        default: false
 permissions: {}              # права — лише на рівні завдань (аудит ЄДРСР № 31)
 jobs:
   umova:
@@ -55,6 +61,7 @@ jobs:
     env:
       REZHYM: ${{ github.event_name == 'schedule' && 'dorakhunok' || inputs.rezhym }}
       ROKY: ${{ inputs.roky }}
+      NEPIDTV: ${{ inputs.pereglianuty_nepidtverdzheni || false }}   # розклад і годинник NAS входу не задають — false
     steps:
       - name: Режим і роки
         id: r
@@ -62,6 +69,7 @@ jobs:
           PERSHI="${ROKY%%;*}"; DALI=""
           case "$ROKY" in *";"*) DALI="${ROKY#*;}";; esac
           if [ "$REZHYM" = "zbir" ] && [ -z "$PERSHI" ]; then echo "::error::Для zbir задайте roky"; exit 1; fi
+          if [ "$REZHYM" = "zbir" ] && [ "$NEPIDTV" = "true" ]; then echo "::error::pereglianuty_nepidtverdzheni — лише для dorakhunok"; exit 1; fi
           echo "pershi=$PERSHI" >> "$GITHUB_OUTPUT"; echo "dali=$DALI" >> "$GITHUB_OUTPUT"
           echo "Режим: $REZHYM; роки: ${PERSHI:-усі (дорахунок)}; далі: ${DALI:-—}"
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0 (закріплено комітом — аудит ЄДРСР № 31)
@@ -142,6 +150,7 @@ jobs:
         run: |
           T="$RUNNER_TEMP/edrsr-tool/erdr_indeks.py"
           if [ "$REZHYM" = "zbir" ]; then python -I "$T" zbir --roky "${{ steps.r.outputs.pershi }}" --out "$RUNNER_TEMP/ix"
+          elif [ "$NEPIDTV" = "true" ]; then python -I "$T" dorakhunok --out "$RUNNER_TEMP/ix" --pereglianuty-nepidtverdzheni
           else python -I "$T" dorakhunok --out "$RUNNER_TEMP/ix"; fi
       - name: Перевірка
         run: python -I "$RUNNER_TEMP/edrsr-tool/erdr_indeks.py" perevir --dir "$RUNNER_TEMP/ix" --sha
