@@ -1,9 +1,9 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261223-0828",
- "zibrano": "2026-12-23T08:28",
- "perevireno": "2026-12-23T08:28",
+ "tag": "e-20261223-1001",
+ "zibrano": "2026-12-23T10:01",
+ "perevireno": "2026-12-23T10:01",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -79,21 +79,21 @@
   },
   "2021": {
    "dokumentiv": 123225,
-   "z_tekstom": 91989,
+   "z_tekstom": 91990,
    "ne_zavantazheno": 1,
    "nemaie_failu": 3,
-   "vylucheno": 31227,
+   "vylucheno": 31226,
    "z_nomerom": 51487,
    "par": 57544,
    "nomeriv": 15709,
    "bez_vidbytka": 0,
    "bez_hesha_tekstu": 0,
    "bez_adresy": 0,
-   "z_oznakamy": 91989,
+   "z_oznakamy": 91990,
    "bez_oznak": 0,
    "skorocheni": 7158,
    "neprydatnyi_tekst": 5,
-   "bez_nomera": 40502
+   "bez_nomera": 40503
   },
   "2022": {
    "dokumentiv": 80250,
@@ -133,57 +133,57 @@
   },
   "2024": {
    "dokumentiv": 123749,
-   "z_tekstom": 99664,
+   "z_tekstom": 99666,
    "ne_zavantazheno": 0,
    "nemaie_failu": 2,
-   "vylucheno": 24062,
-   "z_nomerom": 58125,
-   "par": 65227,
-   "nomeriv": 14528,
+   "vylucheno": 24060,
+   "z_nomerom": 58127,
+   "par": 65229,
+   "nomeriv": 14529,
    "bez_vidbytka": 0,
    "bez_hesha_tekstu": 0,
    "bez_adresy": 0,
-   "z_oznakamy": 99664,
+   "z_oznakamy": 99666,
    "bez_oznak": 0,
    "skorocheni": 10662,
    "neprydatnyi_tekst": 21,
    "bez_nomera": 41539
   },
   "2025": {
-   "dokumentiv": 120304,
-   "z_tekstom": 94384,
+   "dokumentiv": 120367,
+   "z_tekstom": 94432,
    "ne_zavantazheno": 0,
    "nemaie_failu": 0,
-   "vylucheno": 25901,
-   "z_nomerom": 58626,
-   "par": 66264,
-   "nomeriv": 14241,
+   "vylucheno": 25916,
+   "z_nomerom": 58673,
+   "par": 66317,
+   "nomeriv": 14243,
    "bez_vidbytka": 0,
    "bez_hesha_tekstu": 0,
    "bez_adresy": 0,
-   "z_oznakamy": 94384,
+   "z_oznakamy": 94432,
    "bez_oznak": 0,
-   "skorocheni": 10353,
+   "skorocheni": 10365,
    "neprydatnyi_tekst": 19,
-   "bez_nomera": 35758
+   "bez_nomera": 35759
   },
   "2026": {
-   "dokumentiv": 102889,
-   "z_tekstom": 84930,
+   "dokumentiv": 103547,
+   "z_tekstom": 85282,
    "ne_zavantazheno": 3,
    "nemaie_failu": 0,
-   "vylucheno": 17942,
-   "z_nomerom": 52500,
-   "par": 59878,
-   "nomeriv": 13618,
+   "vylucheno": 18248,
+   "z_nomerom": 52809,
+   "par": 60213,
+   "nomeriv": 13648,
    "bez_vidbytka": 0,
    "bez_hesha_tekstu": 0,
    "bez_adresy": 0,
-   "z_oznakamy": 84930,
+   "z_oznakamy": 85282,
    "bez_oznak": 0,
-   "skorocheni": 9057,
+   "skorocheni": 9130,
    "neprydatnyi_tekst": 14,
-   "bez_nomera": 32430
+   "bez_nomera": 32473
   }
  },
  "lantsiuh": "",
@@ -196,67 +196,67 @@
   "zmineno_vmist": 0,
   "hrupy": {
    "0": {
-    "dokumentiv": 60514,
+    "dokumentiv": 60537,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "1": {
-    "dokumentiv": 60553,
+    "dokumentiv": 60585,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "2": {
-    "dokumentiv": 60582,
+    "dokumentiv": 60612,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "3": {
-    "dokumentiv": 60651,
+    "dokumentiv": 60691,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "4": {
-    "dokumentiv": 60540,
+    "dokumentiv": 60569,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "5": {
-    "dokumentiv": 60315,
+    "dokumentiv": 60345,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "6": {
-    "dokumentiv": 60340,
+    "dokumentiv": 60375,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "7": {
-    "dokumentiv": 60787,
+    "dokumentiv": 60809,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "8": {
-    "dokumentiv": 60846,
+    "dokumentiv": 60876,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "9": {
-    "dokumentiv": 60593,
+    "dokumentiv": 60620,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "10": {
-    "dokumentiv": 60766,
+    "dokumentiv": 60798,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "11": {
-    "dokumentiv": 60752,
+    "dokumentiv": 60784,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    },
    "12": {
-    "dokumentiv": 60741,
+    "dokumentiv": 60782,
     "naidavnisha": "2026-12-22",
     "bez_daty": 0
    }
@@ -266,17 +266,18 @@
  },
  "kliuch_versiia": 2,
  "prychyny_zmin": {
-  "дострокова звірка зв'язків «не підтверджено»": 2355,
-  "повтор невдалого завантаження": 4
+  "змінено статус": 403,
+  "повтор невдалого завантаження": 4,
+  "новий": 721
  },
  "testy_zbiracha": {
   "protses": "Тести edrsr.py",
   "rezultat": "success",
-  "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51265010397",
-  "sha": "87531c85b2138fbf8239cdcdd7b476a110e6b453"
+  "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51269132156",
+  "sha": "d1417de4f9e9bb4fc41773cd0bb81cbdd5290755"
  },
- "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51265490641",
- "zbirach_git": "87531c85b2138fbf8239cdcdd7b476a110e6b453",
+ "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51281603452",
+ "zbirach_git": "d1417de4f9e9bb4fc41773cd0bb81cbdd5290755",
  "zalezhnosti": {
   "python": "3.12.16",
   "duckdb": "2.0.1",
@@ -285,7 +286,7 @@
   "pypdf": "6.17.0"
  },
  "skrypty_sha256": {
-  "erdr_indeks.py": "6664dee400fd69271d072b8de266f5c3384e51951295dd4dcf33edf16dd6837d",
+  "erdr_indeks.py": "7625bf688c14be81b1df44bb6a19fa65a8df97eec11bbd6d462ba0a46b826fc7",
   "edrsr.py": "b577fb593634f97f6d1380f09d74fb927454d1ab13985b685e30053e6a6aac92"
  },
  "ne_v_metadanykh": 0,
@@ -303,8 +304,8 @@
    "sha256": "f1744361cafa05fe36a641e4ffe7f876de96340a32df49023827e2f25fe3a28f"
   },
   "dok_2021.parquet": {
-   "bytes": 2898227,
-   "sha256": "11c5ddd5ebba7edc14ba5f507497165d91dd22fad051d98f2638d536d2b56929"
+   "bytes": 2898243,
+   "sha256": "7c90d8c78fa37f1a4c3e6f8c8db8f6b8aacb9222fb6eec3b668d15817ea87f06"
   },
   "dok_2022.parquet": {
    "bytes": 1975602,
@@ -315,16 +316,16 @@
    "sha256": "530445f9486b08244481644f4130786bb1ebd8f0b1e09e53cfcb94ace62e4aa7"
   },
   "dok_2024.parquet": {
-   "bytes": 2975253,
-   "sha256": "eb77b5ab810ac03d585b15f5c33bd9f082728b7e77869720ba33d3c7e1f31f90"
+   "bytes": 2975157,
+   "sha256": "a6eecceda09d564c0b282432dfbb0b264a3a69f2e033aefe24eda2b1a9e175ad"
   },
   "dok_2025.parquet": {
-   "bytes": 2862402,
-   "sha256": "e68e19501b77de09b086f2499c55ad911f33c6d42629e89437d841de19a74c94"
+   "bytes": 2864131,
+   "sha256": "664be97871a6972059ac3ee94e1843ae2a3925abbdb830e6cb7b5030b5d78db3"
   },
   "dok_2026.parquet": {
-   "bytes": 2505736,
-   "sha256": "393d535302ae6d97329e722ea9e33fa113e9f6c3852e76c849798ace27559273"
+   "bytes": 2519512,
+   "sha256": "c50200fba36a621704856deba92115ca5da90a9389bba7581b291a4962a42d70"
   },
   "opysky_2018.parquet": {
    "bytes": 42221,
@@ -359,8 +360,8 @@
    "sha256": "3bf323a2918fee03ed6eef8fe28201ea2966a4af18da5685cce344f7a074e36a"
   },
   "opysky_2026.parquet": {
-   "bytes": 32612,
-   "sha256": "889c947afd2b99ebb3cee65a2c14abbf917ba3a53de845530f5bf7ee40888a69"
+   "bytes": 32669,
+   "sha256": "e0686bd5075fa934e22ecca0a20a04b4ddef2e8f96c26bd69e0a81c5699f4d1b"
   },
   "pary_2018.parquet": {
    "bytes": 548458,
@@ -387,20 +388,20 @@
    "sha256": "ad589bcde074d8db9992fc52b92474e924fd1884f9edfcfe9bff879b597ec1b9"
   },
   "pary_2024.parquet": {
-   "bytes": 839333,
-   "sha256": "4f3b4a32e28ab5efc39ab0de241a2184e848cf005ee8e130d1c46e383e181573"
+   "bytes": 839375,
+   "sha256": "6c010cebedb932aa3d91972bc53a2fac8cb76c399a3981be4a19a1ab7d19d8f4"
   },
   "pary_2025.parquet": {
-   "bytes": 839129,
-   "sha256": "249bb0580345b4f6bd8e2211f7f7273a9455a265d1dc7a33317971b7c8144bc1"
+   "bytes": 839732,
+   "sha256": "f751702365bc36d086c2cbf122dcb0718adafaa1cb03a8b06ffe1a0b279c0da7"
   },
   "pary_2026.parquet": {
-   "bytes": 755328,
-   "sha256": "bfe07a6f49a813e3aea9932150d81de29189f1a12576f1f5ee4ff8df73b9f877"
+   "bytes": 759050,
+   "sha256": "0fc247ca9a300968844e87b654c4fcd7f64b34b8a131f4fa42135cf72dda3d8b"
   },
   "erdr.json": {
-   "bytes": 11918,
-   "sha256": "3b29381131a91d69a8d66737952c635b4ca9bd127f381c64f75b6a74b8fe9ea4"
+   "bytes": 11882,
+   "sha256": "0a1ce5196689638e2c9f6bfd227e3e3549f942c8adb5cc4579e9f119344f4315"
   }
  }
 }
