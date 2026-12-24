@@ -1,0 +1,36 @@
+{
+ "format": 1,
+ "bazovyi": {
+  "zibrano": "2026-12-24T19:04",
+  "novi_do": "2026-12-23",
+  "roky": [
+   2025,
+   2026
+  ]
+ },
+ "ostannii": {
+  "zibrano": "2026-12-24T19:04",
+  "novi_do": "2026-12-23",
+  "roky": [
+   2025,
+   2026
+  ]
+ },
+ "zrizy": [],
+ "podii": 0,
+ "versiia": "1.0.0",
+ "avtor": "В'ячеслав Плескач",
+ "dokumentiv": 18368824,
+ "files": {
+  "podii.parquet": {
+   "bytes": 137,
+   "sha256": "6f5ece8ceb5e2d7f0155fc1bbe97f1c48d4f8a6a87564bdc86b4d51f1f093318"
+  },
+  "stan.parquet": {
+   "bytes": 445227,
+   "sha256": "244f66e7cd04d1719319dfd093092e4ebce22907f76787a9ac5b8fc89c8bd69f"
+  }
+ },
+ "repo": "viacheslavpleskach-cpu/edrsr-indeks",
+ "tag": "z-20261224-1904"
+}
