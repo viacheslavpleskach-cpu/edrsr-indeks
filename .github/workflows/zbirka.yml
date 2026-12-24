@@ -122,3 +122,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python -I "$RUNNER_TEMP/edrsr-tool/edrsr_indeks.py" publikuj --dir "$RUNNER_TEMP/ix" --repo "${{ github.repository }}"
+      - name: Журнал появи й відкриття записів
+        # після публікації: збій журналу не зачіпає індексу, а позначає запуск неуспішним, щоб його помітили; наступна збірка
+        # порівняє з останнім опублікованим зрізом (події не губляться, лише ширший проміжок)
+        if: steps.ch.outputs.chastyna == 'potochna'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          Z="$RUNNER_TEMP/edrsr-tool/zhurnal_indeks.py"
+          python -I "$Z" onovyty --ix "$RUNNER_TEMP/ix" --out "$RUNNER_TEMP/zhurnal" --repo "${{ github.repository }}" --pochaty-auto
+          python -I "$Z" perevir --dir "$RUNNER_TEMP/zhurnal"
+          python -I "$Z" publikuj --dir "$RUNNER_TEMP/zhurnal" --repo "${{ github.repository }}"
