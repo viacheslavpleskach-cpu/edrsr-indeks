@@ -9,15 +9,14 @@
     2025,
     2026
    ],
-   "zibrano": "2026-12-26T16:20",
-   "zibrano_utc": 1798294839,
+   "zibrano": "2026-12-27T09:23",
+   "zibrano_utc": 1798356192,
    "edrsr_indeks": "1.5.0",
    "edrsr": "4.11.0",
    "shardiv": 128,
    "grup": 64,
    "doc_krok": 500000,
    "novi_dni": [
-    "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -46,10 +45,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "dni_dzherela": [
-    "2026-11-26",
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
@@ -78,16 +77,17 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
    ],
    "dzherela": {
-    "2025": "сайт ДСА (court.gov.ua/opendata, набір 879), архів оновлено 26.12.2026",
-    "2026": "сайт ДСА (court.gov.ua/opendata, набір 7636), архів оновлено 26.12.2026"
+    "2025": "сайт ДСА (court.gov.ua/opendata, набір 879), архів оновлено 27.12.2026",
+    "2026": "сайт ДСА (court.gov.ua/opendata, набір 7636), архів оновлено 27.12.2026"
    },
    "kliuch_versiia": 2,
    "kilkist": {
     "2025": 8866704,
-    "2026": 9582673
+    "2026": 9607424
    },
    "mezhi": {
     "2025": [
@@ -96,7 +96,7 @@
     ],
     "2026": [
      133050996,
-     142719470
+     142745408
     ]
    },
    "files": {
@@ -257,8 +257,8 @@
      "size": 2390981
     },
     "doc_0285.parquet": {
-     "sha256": "5a07470f19c8e8ab3e4f3ca813d348613ee1e03e7d8d3b32c4be9099165ae2f1",
-     "size": 1035477
+     "sha256": "d9c10ac54386dd09b3b42c77dea8a479f0ffab435c7840b81562cc7776c26a7a",
+     "size": 1151508
     },
     "instances.csv": {
      "sha256": "dc2acd9c80472b905abc6b1d98561b5d7ae0b2f8c9130155fd18e12dc26d0173",
@@ -271,10 +271,6 @@
     "justice_kinds.csv": {
      "sha256": "5d184462d8f3ef852e8a4a845dfca84a8d5d435316b67bce18ad731e64d77e90",
      "size": 163
-    },
-    "novi_2026-11-26.parquet": {
-     "sha256": "899d5605ce591b73f1a710bf2e95d74dc160936ee11f289a55682630e0812b71",
-     "size": 1473080
     },
     "novi_2026-11-27.parquet": {
      "sha256": "a722c3fa4c5bed377c87fbed7c3c40f7e7cf04711b3bcfe27d33a03fcc9a10a4",
@@ -392,785 +388,789 @@
      "sha256": "fec6501f01184e74740f70eeed0754920cb452bbf611b0d89cbae3c6a24899dc",
      "size": 1840868
     },
+    "novi_2026-12-26.parquet": {
+     "sha256": "96b8d631c87d7d433d4dc6204041fc29775533c6f9a64f473d898083e49bab3f",
+     "size": 351348
+    },
     "regions.csv": {
      "sha256": "519cc61672167c5082a3d84b88bd3a66e627fc7db791a25a2dd50030d16c4745",
      "size": 1292
     },
     "sprava_000.parquet": {
-     "sha256": "6686755353dc0ad2d83ed94de2985663d3437541994c10cf7e335628f67f8801",
-     "size": 5077451
+     "sha256": "8a2264cc3c56a14926f42b795df9ce0d0d25d17e3963261c44f7a3882c47b913",
+     "size": 5082221
     },
     "sprava_001.parquet": {
-     "sha256": "751385b415f54cab5908fea4ee500285138a871c5a40de534a6e74a2046bb1fc",
-     "size": 5125125
+     "sha256": "e55be7d4eca9d0bb8db5938783fb1b3ef34e84f201c3e777908302d163f711a5",
+     "size": 5126241
     },
     "sprava_002.parquet": {
-     "sha256": "05c6239e5a4415eff7ac2bbb4bb06c79ef9769d5c1f1270543c794bb7ff251b9",
-     "size": 5082233
+     "sha256": "f98bf896e8447077402b8228fca7899a2861056a32c549a0200511fd412b5ce4",
+     "size": 5085929
     },
     "sprava_003.parquet": {
-     "sha256": "a0b5a2c2a53a92b10d1357b5256d49f871b7522149b9117a8542b32d4698cd3a",
-     "size": 5061194
+     "sha256": "6e611f0cdc8c3069dacf6fdc77d470f7bc0cc9eb2501801ff86e338d2e7dbc3e",
+     "size": 5065195
     },
     "sprava_004.parquet": {
-     "sha256": "06ce4cc1405ea86c22300fe2b0da807ef61898a2575da916cc4bfdc6f9e6fd91",
-     "size": 5126697
+     "sha256": "f8ab195b01cec4eddc6044a7074c9368b9f84fbfd2ec417ed50fb28f80cc1c3d",
+     "size": 5127250
     },
     "sprava_005.parquet": {
-     "sha256": "9d7253dd1d354c26b3787f05806d30aba1cd8fbef0c90709737883fde4392812",
-     "size": 5114622
+     "sha256": "f8921c99b68af4e5dc7f0724d9dfad3b0db30b3f29828a623d1b4b12c64e1f7b",
+     "size": 5120974
     },
     "sprava_006.parquet": {
-     "sha256": "08aa63755c7fec83f6b4eaa73b530033dc032777c07f9e1b5dadb30440c3de81",
-     "size": 5038374
+     "sha256": "ff30d8e14516b9c4cf59b37f70425d0efce1545d38c2ccb7675e502460370584",
+     "size": 5038510
     },
     "sprava_007.parquet": {
-     "sha256": "03bb4ac4955eb38d7f8724eaff98a4f5c42ea6073e2cfd74412307f5debd3264",
-     "size": 5051562
+     "sha256": "d3b1e884c9f9e496528966fcd6c32a61036b156f3195840ea6dd867c1a4b2834",
+     "size": 5056266
     },
     "sprava_008.parquet": {
-     "sha256": "b2c2449e0b6a2be53af8ef0a7e94ca4d2c3fc16e3991cb90f2d094e1ac67a5d9",
-     "size": 5032705
+     "sha256": "842d955d02cf15357ab4950d7f2b9eadc9787ff6c67d24ea8df9d40238b31626",
+     "size": 5036955
     },
     "sprava_009.parquet": {
-     "sha256": "283c3a0e9ca6f7f3c9257265a09698c1aa792f021f2dd9d3603f772967ea47b6",
-     "size": 5048154
+     "sha256": "7d159e7698a3bffd8864c0b47c8350e0c7e140b82b8d29cfd07bd76667c50911",
+     "size": 5052214
     },
     "sprava_010.parquet": {
-     "sha256": "8b7302520547ca3e10f719b908b423006ce221ec9d96275a264f64b9c1210a3e",
-     "size": 5032900
+     "sha256": "d1322cf1e7f0bbd4b163207a985cccf4505327a041c1bb58e43f93c01d39e9f1",
+     "size": 5038327
     },
     "sprava_011.parquet": {
-     "sha256": "218eb90c4b1ec7e0606c10db95e17d30bc750dea9e8585c48b922f8c0a0491e3",
-     "size": 5035376
+     "sha256": "75c7b0a8ef9fe5631570362c0612dcb6ff114a66dce73f5a50437c6532fc6cd3",
+     "size": 5039126
     },
     "sprava_012.parquet": {
-     "sha256": "9ff277ddfb60f5480c9913689765224e15f2d2d4756d3a03d80bdfd64c856a19",
-     "size": 5067697
+     "sha256": "b954e8f6e849e827a3dbae9d56df4562730198653cb2deb9646de23415519ad4",
+     "size": 5069749
     },
     "sprava_013.parquet": {
-     "sha256": "0268be97df68d463834b829be8df16d0052b6186fadcfc9ad88ed30f82278c68",
-     "size": 5027867
+     "sha256": "a2258a6ad1f5aadfa0d3305c7cf53080babf60f62186e4d80f3664c7d25ae5bd",
+     "size": 5030586
     },
     "sprava_014.parquet": {
-     "sha256": "40215138e1d1c4204b87ea965c62beb045d9e449166044834f3149309b8c96a9",
-     "size": 5034203
+     "sha256": "696ca254636885751e4ea1ec7a76b1cc1d8ed945b7ddf79ec26bed784a25ff73",
+     "size": 5036824
     },
     "sprava_015.parquet": {
-     "sha256": "a3944742820324ad5fdc49fab3769f8a6ca20c2404028dfd1e366e461e0e302f",
-     "size": 5114041
+     "sha256": "f194bdf01aece79bcbd52e0136b3cb0fda8c58669e1b51cf7815144c3e58ccdd",
+     "size": 5118296
     },
     "sprava_016.parquet": {
-     "sha256": "a2ada59009223870e69c21139ef04c06e25ce99436fbe437e4e9cc29b36f937f",
-     "size": 5070805
+     "sha256": "46cd75c10220d6fdae246b63f86d977264241681e382a8b72699328ab6c04bd6",
+     "size": 5075506
     },
     "sprava_017.parquet": {
-     "sha256": "bdd6229fdf6095bbd2560023fd1c33a773926594e1d304d6b8eb933eaeb81e72",
-     "size": 5089661
+     "sha256": "6564511f5d38693b8e6478b3da11c35bc12d72e3e83c17b524f54d6a54fb6267",
+     "size": 5094790
     },
     "sprava_018.parquet": {
-     "sha256": "203f15b95cfaec0199e8c743ce055d2dce7a308671330172eebd42f359f8575e",
-     "size": 5073652
+     "sha256": "d650cbc491c44a6633e1373b9da1534947ae7309724317fe89478b8646b6e87a",
+     "size": 5077815
     },
     "sprava_019.parquet": {
-     "sha256": "420f13ebd181469e43bc6ff195637627f52ed4ab9a18adc1262110d59c6ce389",
-     "size": 5109841
+     "sha256": "91a81a6d127806399017b3ecf3cdd3a09e507906744525bc07334bae6b4d8f8f",
+     "size": 5113472
     },
     "sprava_020.parquet": {
-     "sha256": "0ac2f9372987bb2bdfe1f8afc1d6af5f07b1701c7c1ed504934761f0ad247490",
-     "size": 5069970
+     "sha256": "35fca9fb74ad923fb7d803dbdfe629290457ba7c968b8c04606ba651e2af7589",
+     "size": 5075914
     },
     "sprava_021.parquet": {
-     "sha256": "039be07c2b4c7ab2bf15b96173239c10e6b80e85f3503c535825b800c223a759",
-     "size": 5097769
+     "sha256": "b44afa9083e4b4591dcebdd3ae4863183645a0e2a5dfb90ff468e082d9cbb81f",
+     "size": 5102441
     },
     "sprava_022.parquet": {
-     "sha256": "d0c7e00e2d829c6adcc791ab9b45e7ce08ac97225605bfdda18c08fdeaadf98f",
-     "size": 5074866
+     "sha256": "2da61a12d12ef45d003b82476a85abf3109fbc0b6b57a254dd46af91ff9ea4e1",
+     "size": 5078671
     },
     "sprava_023.parquet": {
-     "sha256": "3abc6bc5105a89474da0ff952f52c09c80e8d33ab4c7673c5ba50337a6c7de78",
-     "size": 5051531
+     "sha256": "698ea9d3dafb17739d7561da4ecce6b59b0f655c36be6ea05ab38d5e0bf606be",
+     "size": 5055978
     },
     "sprava_024.parquet": {
-     "sha256": "43f0cbc6e34789ee77ca272cc4f39e7623a11963253591f14d9c533c9a133394",
-     "size": 5008627
+     "sha256": "330b57eb544f4b6e2f5cf29f3aaf86482485abea9e6675420afa477ca62e4056",
+     "size": 5013526
     },
     "sprava_025.parquet": {
-     "sha256": "00e3e8428c06303093b267029756ce3a246c6b6574b817fcb01580a40b5feef0",
-     "size": 5062864
+     "sha256": "5861c6060cef11dd883a15a04e158cbd9812141d2dfa93c76c673ead4e7c50e5",
+     "size": 5066853
     },
     "sprava_026.parquet": {
-     "sha256": "dacfac1fd5227d578577172e4d1636e93adb8508fc6af152a99d036e2bcd7e62",
-     "size": 5061991
+     "sha256": "c461c6062fbd99db723f5cd09a9dfaa034cc5a2455d838df7f9988a3df98b542",
+     "size": 5063772
     },
     "sprava_027.parquet": {
-     "sha256": "2afb80f780da3d9656b6419a7e9fe190ea3a91b060e867c5078f32cfc49a19b2",
-     "size": 5048378
+     "sha256": "97600c05006c8376aa5f254e06a892ca8feab9a27a474a2232f0942b24914cec",
+     "size": 5053925
     },
     "sprava_028.parquet": {
-     "sha256": "1c3439a60a904cfeb995288f1499c9d560f715f1b3088b2bd4783a7411381596",
-     "size": 5094108
+     "sha256": "88f5d9ef1448b54d1a1134f235a5fedc2a2fe24b9bdfce9c5ec8e0366c11509a",
+     "size": 5096220
     },
     "sprava_029.parquet": {
-     "sha256": "d9b972475913f178d8939aafac36ea69d0c8101ff0baff63ff31a12af65b25c3",
-     "size": 5077861
+     "sha256": "597248cf92ecd6ef3dc97bc5010b203c705b1e5011caf6ad7a2eff7a20a54df3",
+     "size": 5083362
     },
     "sprava_030.parquet": {
-     "sha256": "b8905e27650e6f351a78f41ad1fd6ecb721ade7b0110f4d0dc53f354e75e477f",
-     "size": 5055262
+     "sha256": "a656685a3c56d527dcae7174da0e40ad2cec611c6892a928727deac844947b18",
+     "size": 5058053
     },
     "sprava_031.parquet": {
-     "sha256": "1829361b8c5b7cc1b0fa18075bf6e372de1c0ee4104c5ec001e88eed34b7adbb",
-     "size": 5075921
+     "sha256": "897fa814d5db8773e523985da49d76fd6ab7814b51b864c9b369fdc8760ca70f",
+     "size": 5080020
     },
     "sprava_032.parquet": {
-     "sha256": "9af424be6d163b4f1d3492ab2b644eaa5c17dfcbd22a9dbcbb474954096c733a",
-     "size": 5072449
+     "sha256": "73c8f0f88f8f9887375162786820aaa531ffb4af171479496ceb2d3d26f9cda8",
+     "size": 5075706
     },
     "sprava_033.parquet": {
-     "sha256": "1795e526a997f4fb99c92352073a58718fa596acbd8ccee558318847097395b8",
-     "size": 5129651
+     "sha256": "9e638d9b3e95304f30d660284bdd8392fe4cc23de0dafe092ef143520408cfd4",
+     "size": 5135530
     },
     "sprava_034.parquet": {
-     "sha256": "72c04e8ef8ef562f94c4a31ba7f1ebc4d261303df3e6478c05743f92f8947fc8",
-     "size": 5129582
+     "sha256": "40e0fae71c0efb0bff6900cad64c3630eef2a6e75e364b51b50afa4af58a575b",
+     "size": 5132004
     },
     "sprava_035.parquet": {
-     "sha256": "e40da399eec9ed3c4362050ded7ce3359fa90ad272e4eeb616efcd1af41706fc",
-     "size": 5087623
+     "sha256": "edc30cde9692cd3d0b785948cd2e09991de0efda173d81f85a8cf32df081e043",
+     "size": 5090779
     },
     "sprava_036.parquet": {
-     "sha256": "d721439e43b7f63cdc5caeea7ff16cda9068546a66377ee92314514c457efe25",
-     "size": 5070309
+     "sha256": "2d9e411776759ce943d9a4dcc0192dc5a9a7124545f198d49e3397dee7776550",
+     "size": 5072590
     },
     "sprava_037.parquet": {
-     "sha256": "fc0489dc7a6ac4808002427109cf43bfcf9cf93bdf7e390fe0dd12e28c6391cf",
-     "size": 5073457
+     "sha256": "45752d44f52260ea50b4d908703838c39afb0e3988c3901730bcca298ce7089b",
+     "size": 5077436
     },
     "sprava_038.parquet": {
-     "sha256": "9698527351347a1e2f4f93a1af41aca0118fdba78d868182c949511a0656b3bb",
-     "size": 5060939
+     "sha256": "351cc5beaf3f8de2828ca3dd5d7899f400ddefc9b64a994ad909892b81dbcc17",
+     "size": 5063823
     },
     "sprava_039.parquet": {
-     "sha256": "8f3b4dbc3e4305f59327f71ad93b57797e9077ae6834b7fede99c1d1b775c3bb",
-     "size": 5058219
+     "sha256": "de2dd39541e62a5fd9a59b980d48cd67eb17242a3546a1a42481c5a7a20ad2f9",
+     "size": 5061662
     },
     "sprava_040.parquet": {
-     "sha256": "833f3ce3016f13e6a5f6aed82fb5e22aa4bb382760436c81790295b01647bf28",
-     "size": 5116935
+     "sha256": "9f4e7d20955addf606dec870c62c33146226d8cd362d1a892eee81e0f9e7e189",
+     "size": 5120238
     },
     "sprava_041.parquet": {
-     "sha256": "cc019f7cbf2808499b92529c5c0c1b4b782804990e1ac14252110dae798069c8",
-     "size": 5026695
+     "sha256": "9d674bb7d9187d7f661e757e21bb86b9dc9d3fae70f52ea5a32d0df920437807",
+     "size": 5031562
     },
     "sprava_042.parquet": {
-     "sha256": "37be6104237d9c3b1fbafba6e5f13cabcd8a11614eda10fd4ce55a69c345f9f2",
-     "size": 5094622
+     "sha256": "889a5b286ae5426f389ca9b84408fed9602543f57cb17e721b5ff9d4f80e71cf",
+     "size": 5098819
     },
     "sprava_043.parquet": {
-     "sha256": "56fb6d6fa986563a4c20b45d8f03ed6ec066fa238e5fc599731bd76fc0cde956",
-     "size": 5061839
+     "sha256": "beebdce1c4fc8745bc9b79693fa1e5fd234004b5d3b55eb14ee1f53aabd24e28",
+     "size": 5064508
     },
     "sprava_044.parquet": {
-     "sha256": "7c73692cc74f010f0705b52e539136c23593c6e91baedaf8acc89bbf7e4a33e1",
-     "size": 5078529
+     "sha256": "a7f656016f54fd9c3a543d2b8d5a47f8bc1250c3e10991f276fd6a992d7cff11",
+     "size": 5081568
     },
     "sprava_045.parquet": {
-     "sha256": "0e51eda82ac887a7fd3fad38fd6ad43730c87ed9c46159802571d4ae09999c57",
-     "size": 5068546
+     "sha256": "bdd93bff483739d25977068a0f3c3afeca3780fa1478133a8e64ed1e38238723",
+     "size": 5069873
     },
     "sprava_046.parquet": {
-     "sha256": "b2fc8bdb5d5b30e8614de8c92f07889acaf4fc2a44e6328d112b6e8737581a72",
-     "size": 5134290
+     "sha256": "3023327ac7f61b5070df1bae5a0aec6787d38daf1a85a1b44ffb0600509ea5dd",
+     "size": 5134406
     },
     "sprava_047.parquet": {
-     "sha256": "521973c9441a41126934d257f726618e49d582a7a24d516bbee360da29d884a1",
-     "size": 5001474
+     "sha256": "a706b273a2c62795593c70d213ba79daca507e395a45a48833fc012d2bc7d53f",
+     "size": 5004131
     },
     "sprava_048.parquet": {
-     "sha256": "f7012d9fb1d704ffd7de295539897cf83b3692fb761334136fabf1d6fb38e5ca",
-     "size": 5113266
+     "sha256": "7673db7960e3c47c656a994bb00ab7f66817c3a9a2d2dbb2f7d8f87a32a6d223",
+     "size": 5112141
     },
     "sprava_049.parquet": {
-     "sha256": "e73b9a399e3c0cd63e3c24f952c83aaae250f1b3bf84233e76e73ea9d2433d01",
-     "size": 5059840
+     "sha256": "efa87353582a38a5a602ada0a1b36cbe2f7e1e53ba1e14ec8d593896980ef4a6",
+     "size": 5061535
     },
     "sprava_050.parquet": {
-     "sha256": "9ab03af5280f3c77cfeab75a7df6c0fa2be6dff7162333d12b52a1702c562343",
-     "size": 5064674
+     "sha256": "74bbe1c014f2001caa17a41051c15f9e92f9d56457349cfdbc4f472146ae30a2",
+     "size": 5066947
     },
     "sprava_051.parquet": {
-     "sha256": "58341793cc8b7c8b2c7d50e2163f2d962b4cd9b306bd8e51736993691bd50a98",
-     "size": 5081514
+     "sha256": "6bc7acc927e16eebeee70f7a30cb870917b0b310dd6f0713683b53d2306eded2",
+     "size": 5085232
     },
     "sprava_052.parquet": {
-     "sha256": "8452f52e828a73dc10ca29f0c256ca33f22019e267d0d724cb36640722630e0a",
-     "size": 5128525
+     "sha256": "1b81c1f9bc11320c7630df47be92a52497a9a3107ecab9f00b4eea1c7bfdb24f",
+     "size": 5132983
     },
     "sprava_053.parquet": {
-     "sha256": "1a023791aa9fcdada74e0a59532e17e86c4a8ebf5d3e495ecda2043a09d280d6",
-     "size": 5080847
+     "sha256": "f7be1fd00afd76ccb09ed9169403085d2058a8b383a58812dbaf7510f67d28c2",
+     "size": 5085135
     },
     "sprava_054.parquet": {
-     "sha256": "9547c9a4947bdea7d877536ed632294b8d9433163dd545cd51214e17de8c07a8",
-     "size": 5118149
+     "sha256": "94eda5316615ea054b350015b741fb711d6a379b7bacda1d3dc8ca3c3c3d33c3",
+     "size": 5120920
     },
     "sprava_055.parquet": {
-     "sha256": "ed0dbca29bc479488139a4f2ac70e06543d24d1e8788397c562b435b38c556b3",
-     "size": 5043951
+     "sha256": "70ebece466b5b7f7ccfb711fc6ffcada259979c5fae70b52252438465ea1988f",
+     "size": 5045826
     },
     "sprava_056.parquet": {
-     "sha256": "5bd7f6eabc7876dd69f57896d53ad086c827b1e04ae6f1d06ad1c46dcd3ee20d",
-     "size": 5138361
+     "sha256": "0aa1f5c80dcf1b0a3b5fd8ee459ff17ee7f2eddfebf20ee0d937be93465c4738",
+     "size": 5142074
     },
     "sprava_057.parquet": {
-     "sha256": "2eba76749bc33dfbf19f3d87a9e0aed9bad1e8e7cd681ddd6f1ec5bd48014954",
-     "size": 5097147
+     "sha256": "890ba20f849cacad0ba655cb4b1d3582c6ca1ac429943e406e12cb497ff2e542",
+     "size": 5099726
     },
     "sprava_058.parquet": {
-     "sha256": "7e4a10655ffe311dddbb3b27cb6497563cb22bdd5f5f19dc72a576ec918d46ea",
-     "size": 5066082
+     "sha256": "58080893ebf0f22ca6292e63dd0a332c8eac54e513df83bba204dd9ec5325ccd",
+     "size": 5067758
     },
     "sprava_059.parquet": {
-     "sha256": "7b1563ab298ab6766d512a3ae811aa0bbf7611325e2b9acff95cc7688e70b779",
-     "size": 5055172
+     "sha256": "a5190ca2dcbe01584acb197b49748786279e06af53c8016b776b2eda53e57aa4",
+     "size": 5059210
     },
     "sprava_060.parquet": {
-     "sha256": "57ee5290d855a08e99ff756bc72bcba29c661777e6aaa3b20639a786f7a09734",
-     "size": 5032842
+     "sha256": "d20849fb3168638de9e839e90d9bee6c8036d35a92ed3ae1ef1aff70416e1e2d",
+     "size": 5036856
     },
     "sprava_061.parquet": {
-     "sha256": "b5123bb251a302e3bbc70db319ed51b3844f2867d0e2fdccf98fc82306472476",
-     "size": 5072743
+     "sha256": "5943fc6c205971748a4f2af995b0b7f221075e800de846b590b0fd61d7ba58ca",
+     "size": 5077386
     },
     "sprava_062.parquet": {
-     "sha256": "3abf58b7504f018048a153bdd7046fe574768dde8a6f401d9bcebabdfe58026d",
-     "size": 5077872
+     "sha256": "d7dda5b61129c53d0316f5c42781421b95c3976b8f53f3b5ad2de80fe105477c",
+     "size": 5084033
     },
     "sprava_063.parquet": {
-     "sha256": "f0aad41fb148328fcfac60ad6cf60eec118b74e65c5580576258b3472d6e59ed",
-     "size": 5098407
+     "sha256": "592a2d2f3e78b588c8ba0b5cbb418f84166b0685998126152d61f0b64d6ea5ad",
+     "size": 5102453
     },
     "sprava_064.parquet": {
-     "sha256": "2bc0e54523e084f9c8364f8a488f1658e142caeb31a7045dafe65c41c36696a4",
-     "size": 5093312
+     "sha256": "cd314f8efc5f73c7e3ee0cbe778c8fbe9d79bcf2b9b2a9cfcb5a921817e9bc3e",
+     "size": 5095986
     },
     "sprava_065.parquet": {
-     "sha256": "f7d1e3cc4bfb43c90cb35761247c74c979e392d8156c98ae383574cc2d2dec9b",
-     "size": 5095578
+     "sha256": "cc93075877d3d4c0dd89e12d314911ebe73af6a9a003ce178c76f234abf00ee9",
+     "size": 5098081
     },
     "sprava_066.parquet": {
-     "sha256": "39836d0f43bb6f363eed37286e7873f381fc089f83ce942c22b41f4adaea2a28",
-     "size": 5086428
+     "sha256": "b1ae00ec8c78aee1926e32318dc6edd65bf8d8428a61386d838c9671f96cc2bd",
+     "size": 5092649
     },
     "sprava_067.parquet": {
-     "sha256": "9c7f31e02d8226558e451b2a4e026e25822d332ead85d596578e23b3491bcc53",
-     "size": 5090848
+     "sha256": "40099cb84b7c2b4960441e2d7a70b84c4cead6f4f91bac383511010a250d55bf",
+     "size": 5094834
     },
     "sprava_068.parquet": {
-     "sha256": "dd5bbf5e085fa647e6a438b0866bef19cfcf8793a39bfdb38e6a1128cb9a7172",
-     "size": 5035856
+     "sha256": "a90cb7f993c38e2d56ad5bf6755c80b2b28258cbaf1c86118c43d4b657e22584",
+     "size": 5039683
     },
     "sprava_069.parquet": {
-     "sha256": "a478abe769591451727aba8db8b639f7ac8856d472d53e83362a2ee72e633b87",
-     "size": 5077340
+     "sha256": "fcba6bfb5edb3ed38364cc2248ade4eff681ecfd1d8ece7b3c20caee31aa7bc7",
+     "size": 5082268
     },
     "sprava_070.parquet": {
-     "sha256": "7fa465c6ddc0ff08016c57dc2eb830239efafd9c4fd3765079c600ffa57bb088",
-     "size": 5027108
+     "sha256": "a441dd1ac6429bf701f1c71f77a0b5380f2d50e25127c9e825003f383e8b4287",
+     "size": 5031537
     },
     "sprava_071.parquet": {
-     "sha256": "c3dc7907c2fdcf11824d38ae2a43353d004538eb898fa7b08e37d085a5fb4def",
-     "size": 5092673
+     "sha256": "85288187a1cb34d40952309062ab5cc143087df6acefadd5f2839ed6c105038d",
+     "size": 5095377
     },
     "sprava_072.parquet": {
-     "sha256": "28e8ab981b445bdc3379f697e1e10dcc23f3e2706f425562c9ecb899cccb7eea",
-     "size": 5019513
+     "sha256": "70c903d842421fc2facd070c5692052dcf2412f142a2d47f02cf4fe255b07da9",
+     "size": 5023120
     },
     "sprava_073.parquet": {
-     "sha256": "cf4b3903370267b79494a5bb8d0e030cc964a79318708d8a6b6d635c286ed953",
-     "size": 5110180
+     "sha256": "709c0b22f8d5d736f9b7253a91b25687d815e8eddf431dda70e4d4ff3e576c42",
+     "size": 5111777
     },
     "sprava_074.parquet": {
-     "sha256": "0b66156c193efc6d96d1212051307b51c1f3379df822ac0c3e19c18582146894",
-     "size": 5080653
+     "sha256": "ed0484515690daec04c042e6744275a757ea3e4b8bfeb2bc9aadd53a94d2f295",
+     "size": 5083214
     },
     "sprava_075.parquet": {
-     "sha256": "a74f0d479d221b54e280dbffd92e40dcb4a976f3a6ac1913e77c5c341c30b84c",
-     "size": 5078936
+     "sha256": "22b5404386c32b5809a2071e5218b17bd0c315863857734056e63f668945276b",
+     "size": 5082795
     },
     "sprava_076.parquet": {
-     "sha256": "44be14ff30f769ca4f7d6c3bb2f2a85701908451a73a9b5483b55b7e6215918a",
-     "size": 5086831
+     "sha256": "71ff0a20a5e1b13aa06200757829426f44ffbe30c071c461ec458966fa51f46c",
+     "size": 5091431
     },
     "sprava_077.parquet": {
-     "sha256": "6e6c8860dc1f5ddb9b56ae9a5841bb67140a817e1e677f030ea62f65f6ea3bfe",
-     "size": 5036713
+     "sha256": "32cabea321feadba0d996a1d2015224a5de35f2eba2b49d3d86d6f38728e6e6e",
+     "size": 5040279
     },
     "sprava_078.parquet": {
-     "sha256": "425ea916651b0071728f50852142052be7009eabb0e4c8aea9ff1ae3b2c3c559",
-     "size": 5088395
+     "sha256": "5e86b9564a9a9de46f44e3dc155ba2d0dd0b37a6bd6abeeebe70416fb594e691",
+     "size": 5092836
     },
     "sprava_079.parquet": {
-     "sha256": "e64e929988034a891c3811f9f797bc34e7dbcf15cebec0c924c1a9154b360c7c",
-     "size": 5044803
+     "sha256": "e540d236504818fc94aa4165219b76f109445f6f6d9d37f03cb2e84392a6a57f",
+     "size": 5046247
     },
     "sprava_080.parquet": {
-     "sha256": "ead6b40f0b027484b16590d962735b76ba8b54da90c40b1a3cff0879c8cde0ca",
-     "size": 5052739
+     "sha256": "c0bddb13d613409f87038d9340fe77aecc38beca640654e3d8dec79988f1e6eb",
+     "size": 5055992
     },
     "sprava_081.parquet": {
-     "sha256": "5ea83cea6784f580b7b8cfa8cb8397ed973215e624c0b67eef89b0b49d5dad18",
-     "size": 5089930
+     "sha256": "4a3575f5741a3bb13a8f4314225ec2cceb42ff106483daa59e69a02aea669828",
+     "size": 5094915
     },
     "sprava_082.parquet": {
-     "sha256": "237991f79a1785aa2aa8a80d91fe7b328a72336244ec1f3f46a4294d86d90297",
-     "size": 5622973
+     "sha256": "0954335e836b27bb1dab0e727dde22fa38748e832bca2584202bd34fd7298b23",
+     "size": 5629826
     },
     "sprava_083.parquet": {
-     "sha256": "62cb032160b666efd568263bcf39f814699bb6c658b3a78dd0092c0f73416f91",
-     "size": 5063173
+     "sha256": "75e3feb2d714d284051235021a961cd82032d58717bbeeed9d1079c391bd2548",
+     "size": 5065769
     },
     "sprava_084.parquet": {
-     "sha256": "ac47ca16b587bc3b0389a1c3795e2112b680b5df27a0bca42b283d2c692203ed",
-     "size": 5069978
+     "sha256": "9cf01113be0d52a56eb45aa3787099cdb2baafdfc7c09a9d9b458ecffb470949",
+     "size": 5072905
     },
     "sprava_085.parquet": {
-     "sha256": "723375483298ed18c5e9637c3daf4cfb83a3b28b9be137d8a686042ad3e53a31",
-     "size": 5086771
+     "sha256": "6534702413d1a4eedcc09754732a4f483e4e494f45ef8bb99af12ec06a25c25e",
+     "size": 5093059
     },
     "sprava_086.parquet": {
-     "sha256": "1ba9a0d02be37a451fe21730080a979ea3edc5416764e403ee581fef966b14a1",
-     "size": 5120384
+     "sha256": "26b43f8a21fb4cbdf1ef2a87cc3b50296b654e6ae5397f5d9a81fdf7094b49ce",
+     "size": 5122734
     },
     "sprava_087.parquet": {
-     "sha256": "ca9bc3fc02025caff963690e15734732aef9adc64bf2dfac36cee2080097fcb1",
-     "size": 5037516
+     "sha256": "039729d1732510f0e01f4d0d4fe2855e9f5e95f51b48bb2371ca20e7e0261c87",
+     "size": 5040548
     },
     "sprava_088.parquet": {
-     "sha256": "11950aa0a2db980fdcf0a7d1d6177e11fb6eee00474542c03041996fc6cf9651",
-     "size": 5053820
+     "sha256": "1b2b24f1b39b04acf7c47785e044b759cca2a80d4f98760af5f939668c156fe5",
+     "size": 5057468
     },
     "sprava_089.parquet": {
-     "sha256": "b50e59129c49cce17ead04c67bd40262dbdddec3eecf3f17bc27de34c62d8bcc",
-     "size": 5077444
+     "sha256": "61c776b3044b322127fcecfd6139abc03458e73659f473ba109d579109a7ef99",
+     "size": 5081572
     },
     "sprava_090.parquet": {
-     "sha256": "58254ffda2548999d6f7caa09b349f37f31ced8a0a4b07a29378bdf94d7d535c",
-     "size": 5033788
+     "sha256": "fdf686a9d7cc979e3248ba69dd74dd65b0774e548b714a92512ece2dc4055900",
+     "size": 5038204
     },
     "sprava_091.parquet": {
-     "sha256": "3b3a9d750ebf3b5abc9975679a8faf36a96486240cf7c5985b186c252f09fdae",
-     "size": 5092339
+     "sha256": "b476cfef996ca15e04b36ac1318bfea9ba2c1a22306ad21f3d8e2757fd1e7d85",
+     "size": 5098087
     },
     "sprava_092.parquet": {
-     "sha256": "ae46882cc5c36661c0986da596ee6b0fa1705b78047fc9fb00a73ad6ab7f3006",
-     "size": 5047026
+     "sha256": "6161932ff9fa64c8707767898c6ceab9cd6c9dca636141bdc58f920466fdf02a",
+     "size": 5051046
     },
     "sprava_093.parquet": {
-     "sha256": "91c902057ca535ff53cb95ee5864e1534e5a9f126d5e3232ab7720549580616c",
-     "size": 5086052
+     "sha256": "7dd27a1ef232a2db8ba57f7b296830b41a8992c8909698eeb0edb092461d773c",
+     "size": 5089639
     },
     "sprava_094.parquet": {
-     "sha256": "d56d0320a025debdecb3740583a804dce4abc0f21d322bbd80007011243b3b76",
-     "size": 5093629
+     "sha256": "d49df97ffd33aa54859e7855bd55aa7819dcd36db7dddc9023c55bec82643f49",
+     "size": 5096457
     },
     "sprava_095.parquet": {
-     "sha256": "3760520a2e3755e9fc5b3ad9f7f4ece1b148d1cafe48244162d52747430fba7d",
-     "size": 5048533
+     "sha256": "8156730c2858c45bcc9812b5e0a20e9d8ed54adf01869d9d7c3c3d855b4d982d",
+     "size": 5054010
     },
     "sprava_096.parquet": {
-     "sha256": "c98afad91adb448a42c66aa8a08ceaacaa1d5d1bc0d9833ed202b688b9d69be7",
-     "size": 5075558
+     "sha256": "74d2d8a60eb2a0724788453714f0235c1b312432a80b34be8b8e44343453827b",
+     "size": 5078412
     },
     "sprava_097.parquet": {
-     "sha256": "78594f45490b24ad9072866cbc7066caed56eb51de68c4a89e66e2cbce603178",
-     "size": 5086324
+     "sha256": "2a52c8e3431fc93bbed2f21f1ba2047f6b018bf832b76460355f8b529bcbff0e",
+     "size": 5089054
     },
     "sprava_098.parquet": {
-     "sha256": "d99245808f1d2a20d3704766c0f461bb5435df30bdebb8146bb4b3b7e6e86e18",
-     "size": 5080653
+     "sha256": "0b5e1206af73fd297f04dfaf0d2e0caf5d1161c870f5a3c8b926c5251d8769e7",
+     "size": 5081855
     },
     "sprava_099.parquet": {
-     "sha256": "ad01aab59c8d7c23ca6790b1a0c6cc07aa88c6fef55f28b530bee3131569a42f",
-     "size": 5106475
+     "sha256": "94a5c772cff6dab26e02063e80250bd6e24c8ea7d0269e86e44a1cbb24a907ad",
+     "size": 5112157
     },
     "sprava_100.parquet": {
-     "sha256": "4f21f6ed4fa78e39d04646c22ea5df90b8a357699a1b6349c4ecdefeed492909",
-     "size": 5052586
+     "sha256": "c8d5ed2d1078a7e7cf79e174e35ab10452a498a5722e6a0916d005dc5a7909d7",
+     "size": 5053771
     },
     "sprava_101.parquet": {
-     "sha256": "0ee76d3221150d2ccd9f3e9b46210ad1a0ca1a4214bb271bbded69ebe2f1e684",
-     "size": 5023296
+     "sha256": "d48511ba82567958dc0de74f17e4379e63ae38bbf7ba00e70989235285dfedfb",
+     "size": 5027048
     },
     "sprava_102.parquet": {
-     "sha256": "464cff4d555c6eda6e106c19c15eda2e40bbb692e8b35505d3be756e61072070",
-     "size": 5138023
+     "sha256": "b8714b6cc52ca07001e6e31e166571f97c3b146e6542f26cb9f4f6a736396852",
+     "size": 5140786
     },
     "sprava_103.parquet": {
-     "sha256": "074a6d5aef2bd1c5ad6618846f93dd3c3c872ee9ddb97b7e86bc601de948435a",
-     "size": 5049465
+     "sha256": "a43b3f8a768e7e3f7824f1a1429c50a875507379c463c08fd7e6816c3f731598",
+     "size": 5050553
     },
     "sprava_104.parquet": {
-     "sha256": "e0b2a8fe3447d0d05ae217c057dedae9a58e2003f39248987bdd3b70fc92feb8",
-     "size": 5067799
+     "sha256": "5e3fcb62cf83cbe55c06473bdfa42bce83047e3b6a84e81c4f2d4a6e18bdc061",
+     "size": 5072445
     },
     "sprava_105.parquet": {
-     "sha256": "3aa8cdcec6acce756847f952d1bcd0c9abee6521159f3d185e549869d08986ee",
-     "size": 5094538
+     "sha256": "f570fc8317a45b951aedee496ae5ca39ac748b3bffeb2629a80956cf0cf53953",
+     "size": 5095468
     },
     "sprava_106.parquet": {
-     "sha256": "0643828a8213bece20f7b648cbbc423c79f33662cd443f1fafcb61a5ffe62ab4",
-     "size": 5073693
+     "sha256": "ebccf7d75d178810184942ff95b72427a5cc1afa736d07fafcedeca28f5d170e",
+     "size": 5077681
     },
     "sprava_107.parquet": {
-     "sha256": "94783f5883a94916b0fa1e803db023c87b271d6bc316c0df80cfdac53f08dd57",
-     "size": 5088194
+     "sha256": "e0d9672719a02d19663227c33edca67d6ec1b69c71c431a49d3db1075786538e",
+     "size": 5091766
     },
     "sprava_108.parquet": {
-     "sha256": "4a176e13df925dae75814d0d3af4cbf172ad1d5204f02a8170c501621e70cafa",
-     "size": 5093981
+     "sha256": "a43440efcde4e99d196597af36d41b40adcc61d2c1f67a2f227e6cf787217574",
+     "size": 5097843
     },
     "sprava_109.parquet": {
-     "sha256": "a92a5be08202d858ed84c3fb4ceec3191be15dfb1ec55a1287f4806cd3c975ff",
-     "size": 5074547
+     "sha256": "359c1f189838b78c5fd02efef7505ac25f1f78f391c6b0bf3920f7073af30c9d",
+     "size": 5075924
     },
     "sprava_110.parquet": {
-     "sha256": "89ef99cb4e2e749c7e7c85e3ead152285fe52f3ca4f0465777dac3e970a5fcd4",
-     "size": 5097084
+     "sha256": "a728cc3d211c378548e35c146f855d1727e414d9e1b1d98a563e794dd2f78674",
+     "size": 5101732
     },
     "sprava_111.parquet": {
-     "sha256": "47c803fc8ce5f770022b0cac4f65094b22a3c6879398129570b2d50888ee7f3e",
-     "size": 5073754
+     "sha256": "4aeecc450e253a37cf85e42427a60491f273bdfb278a7e8260cf5f80ac7ac69c",
+     "size": 5078887
     },
     "sprava_112.parquet": {
-     "sha256": "046dede18d4547c4ff23c600fb42012ddb812c262b6d4827e1df67b83948a6df",
-     "size": 5062333
+     "sha256": "4e57da6f10d5d86617346217ea56cfe1d24232630d73be0816f9c34fa8907a60",
+     "size": 5067177
     },
     "sprava_113.parquet": {
-     "sha256": "f5e9c00639cc3d19f0008ff961c1ea0b425ac649876685ed465ea70bd1a96c6b",
-     "size": 5066891
+     "sha256": "82ca40774e5a410be22f2d982fb8fd4e0a10a759d44e9167a3891ad5a9515ca8",
+     "size": 5069479
     },
     "sprava_114.parquet": {
-     "sha256": "dedfd6b482dec8d472ec2722a09bf1d8e31066c793fcffec3f7169b5fd7f3a7d",
-     "size": 5064406
+     "sha256": "14ffc66a372578595ac9757c40f67a53640a83a631ba05baf407e1368b3d6f68",
+     "size": 5066910
     },
     "sprava_115.parquet": {
-     "sha256": "bc6439335986c420e74a6908b2a3641ab031ee620f355764fb78aca857f72df6",
-     "size": 5044536
+     "sha256": "e792c732b36130ace4f3529d896e50112d54614be39d4b85518a01722e64a09d",
+     "size": 5046727
     },
     "sprava_116.parquet": {
-     "sha256": "4b5b62d8b74c0ccde7a500d53a75935a1d006603a1fc6ab5f1b3d14d366b9733",
-     "size": 5087767
+     "sha256": "932573f068eb1ccf2402b203e73d292fdcb8b406b9ba5a4facabdcd55ce4090f",
+     "size": 5089994
     },
     "sprava_117.parquet": {
-     "sha256": "f9c8293d7c43b39fb117f17d5ab0f881c2690f4f9d899deddf77fb9762dd9fad",
-     "size": 5126680
+     "sha256": "a52b88443cadcca2c5a895a210ca33c39eb52a85879e46c33286a12a950c6b53",
+     "size": 5129010
     },
     "sprava_118.parquet": {
-     "sha256": "525993f629abf49f0d2b9be4cc75439ed2f4dd91a3280ffa75c6c44cdfd0e654",
-     "size": 5016095
+     "sha256": "fc1f0b5381cb84714c71dc8baf9f0a20198690141a2395077960aa0199b370ce",
+     "size": 5020741
     },
     "sprava_119.parquet": {
-     "sha256": "cd4e997643ef8f16dd23a8d9e3000f4157ab4afd518a9e6c9b17c505ea253805",
-     "size": 5135667
+     "sha256": "2d23208111437477120b25a43cfb31f316a67558b5029364798609bea538dc76",
+     "size": 5132108
     },
     "sprava_120.parquet": {
-     "sha256": "b92fbcae3ab7b5b380a799736b08b982b32bfa6370ddb872fceff6fb4726bbec",
-     "size": 5022017
+     "sha256": "10082704504273e9d13e6a3ab945ece9f5959eeaeae6e29683ee3503ebe7cbf7",
+     "size": 5025328
     },
     "sprava_121.parquet": {
-     "sha256": "9caf7fd30328ec2cdb9658043696ac298f47180d9b0e24cc64d5a0147e27a106",
-     "size": 5123291
+     "sha256": "b9dc3964db0b0fc963f141fa6dd59e3f4f46a91a0581533d010bfdd51592cd52",
+     "size": 5128154
     },
     "sprava_122.parquet": {
-     "sha256": "4532489377a2479dd520d0d3b0f641cfca9eba07b475e73c2cab18352943882f",
-     "size": 5119607
+     "sha256": "f4599c186ca39bfdf9b4d95b95f1b0ba4abc43dc94f8185218705fffa34fe88e",
+     "size": 5124073
     },
     "sprava_123.parquet": {
-     "sha256": "028501e128385a9f63dfb004eb3f542e7dd1b4fd4d70f7132b6b6ce56dfde639",
-     "size": 5077426
+     "sha256": "8117bf789ee10f667dd062915362164342bd120c731495c0adde7bf53b0a9c8f",
+     "size": 5081752
     },
     "sprava_124.parquet": {
-     "sha256": "278d066fb8089f6221bb0ee77bac556efce943ccbd0e33de25024b19da42f4f8",
-     "size": 5063524
+     "sha256": "da8b33ce287e4c4fa340a5b83a0f3261cebd3998d416fdc11ae62d4b11c3b82b",
+     "size": 5067361
     },
     "sprava_125.parquet": {
-     "sha256": "3c7159435b28e51a44709c081741bcb5abdb6a660a48696d1cf5b192a518a5e1",
-     "size": 5041042
+     "sha256": "c72f603b16e715c980429b10e6e92563d81f19c3b75526a270ac9c237e2e0c99",
+     "size": 5044544
     },
     "sprava_126.parquet": {
-     "sha256": "2cf7a8881f617a7f1b1eea42d176974eadfc8b51411b57ce08c4b95ec9a49055",
-     "size": 5040575
+     "sha256": "e4be6b6dcaa18b1fc2ad44f927697c02627169fe325c8990340f7659cacd2759",
+     "size": 5044220
     },
     "sprava_127.parquet": {
-     "sha256": "5432e4ce0705a4f89735a072155c5c79c65f25d292a8326fa133b8451b635882",
-     "size": 5041492
+     "sha256": "b5617763bbd2a39c5948c5dc01af73945dd9b0723147d3e387179fbd9fb827a8",
+     "size": 5045969
     },
     "sud_00.parquet": {
-     "sha256": "9e473f595e7244fa9cc5186de816ecbb6ad91720736fd3625343f51564042545",
-     "size": 901322
+     "sha256": "f69a494423370789f383f684c5850ca1c62678a471ebae99a395f68203628850",
+     "size": 902097
     },
     "sud_01.parquet": {
-     "sha256": "80b7622f6ed1b9adb397737823669c66a39ecfcbedc9617cc556ae38f9b7cf85",
-     "size": 10867706
+     "sha256": "5fb37f9bfa79b79f0db185091cf69a1a47782257de806fa931b86309d315afc1",
+     "size": 10870082
     },
     "sud_02.parquet": {
-     "sha256": "8b5428c5f1e4894a2e89d75060c47828e024bce870ece8f0f99f409d5789295b",
-     "size": 6567086
+     "sha256": "e70586a948fba65c3a0e4259d968bbd2b8a94639d7349d14d00007f4ac038efd",
+     "size": 6569265
     },
     "sud_03.parquet": {
-     "sha256": "8c46e84f24f89de4a85c6ccde91607c96aa3d330bb40b1dcab4f1d82da5977ea",
-     "size": 8093425
+     "sha256": "d55aed910d70838759119e5a99e5a8f419b39157173232f5408356648670c4ff",
+     "size": 8098919
     },
     "sud_04.parquet": {
-     "sha256": "cde70b16d34a3ef3822f0275d809cc38b14faa8f600459f0acd9b3f0fc2b0c05",
-     "size": 3843297
+     "sha256": "80ae2b8aaa46de3227b52e5f840909ffc9ea19bcee68ac42661bac35157875ef",
+     "size": 3844418
     },
     "sud_05.parquet": {
-     "sha256": "ddfcd0f14b1fab0480ae89657a4a0ccb30a9fa8457dfd18e048be94dd5d587af",
-     "size": 3354729
+     "sha256": "5eb5593af14e76f924ea65da1c0e4a15c27fbbdea8de67640c5a4252c03d722c",
+     "size": 3356848
     },
     "sud_06.parquet": {
-     "sha256": "4eed7dc0a266c53412b437135c83be39e90f59d3d7d6c185a0e1c878d0772f39",
-     "size": 6678842
+     "sha256": "917d5de3804ba8baea96ef8fce4b753ee48a9c5dfadc9bf536fb62b7df1caa7b",
+     "size": 6680809
     },
     "sud_07.parquet": {
-     "sha256": "30c3ef57a2270e2ba5732db5cc64ef03b5c5ad9956c930c8a2004543ca4f3ef0",
-     "size": 3301947
+     "sha256": "a5e30ab5c3310b5583730f5c5b5bd3cf92d880e48121485b579989d6e1ae7434",
+     "size": 3302226
     },
     "sud_08.parquet": {
-     "sha256": "6b93516231a4337f2ad6592a8929edc9d4cf84303d8392f1738ef109ee8fefaa",
-     "size": 7210028
+     "sha256": "5301798f3a027f95c45ef57d23f97ecb7b4854755d484ff8ba718d7ec808af8f",
+     "size": 7212479
     },
     "sud_09.parquet": {
-     "sha256": "0e1fff0b89b915873ea7350ab3c067c2265beac3fd0f8f95051456dc6be5cf78",
-     "size": 8167176
+     "sha256": "b85bfaa0e20f7f79499213357e02eef7a41da3d0924dade47c336327b9d57b25",
+     "size": 8172381
     },
     "sud_10.parquet": {
-     "sha256": "cb1190ea92bf811a03bd84a5b6bb31c135190cafe23854983fbfa2358e5ccaec",
-     "size": 10104111
+     "sha256": "d1191846c06315a67ef1f284c3df12688811a16fa69f0d479fa200f6b5cc5204",
+     "size": 10104511
     },
     "sud_11.parquet": {
-     "sha256": "afbd7f8f98ed8eb41d38fbecd1df0c1bcf1305ee0491e2c59a4b79f1b030269c",
-     "size": 11827054
+     "sha256": "6dad19e358252889d807afdbcf488758834e4ee0ce05b5d678fc0040e91d816b",
+     "size": 11829493
     },
     "sud_12.parquet": {
-     "sha256": "534900fd740f26035debccfd3a6b3fe47ed3be75256703f2f09cc64cd072501c",
-     "size": 8393958
+     "sha256": "83cbdbc6cb3df02dbf064cced74dab365da109ee717d7e7f87d772bdad0eccca",
+     "size": 8396118
     },
     "sud_13.parquet": {
-     "sha256": "57c5877d933beee3c5f75dd48acc699a2b0664673e7067df76c0748f4a0f4ff6",
-     "size": 15008492
+     "sha256": "ad80f6deb8d6ee714c0848aa89c20b2303929cb682bf5498241c79d462981dca",
+     "size": 15017864
     },
     "sud_14.parquet": {
-     "sha256": "9c775a1921752d7ffe273d2cf2e62d3d7595c7f4100b6ae4e436a6ff53e1b5cb",
-     "size": 12108040
+     "sha256": "b96a575d40d26df068bef186fa059d94e306433a7e85faa1896ebdaf883182b1",
+     "size": 12110348
     },
     "sud_15.parquet": {
-     "sha256": "765936ca10912a79164d8713916c2d19625569663ae076e446e126e9c925befc",
-     "size": 7031978
+     "sha256": "9166d28e6a8e1b0eb8a98b2c55f03be1152024f9cc6d4e190456fe74a6918df5",
+     "size": 7032453
     },
     "sud_16.parquet": {
-     "sha256": "a6b7a1757f60f7fdbd8310e32302a456eb5c4e5f7a088146d24fd78b5f39f5a5",
-     "size": 5203407
+     "sha256": "4595cb55cffe6e6565326d150a7a4fed150e40451e6e47d3a4ba844cda97c56e",
+     "size": 5205694
     },
     "sud_17.parquet": {
-     "sha256": "a66b91d240e460e483f8b73e0ca6b3dad41a45eb07f374c1f60003e3af0f34fb",
-     "size": 7531095
+     "sha256": "01aa6fc9b9bd445434cb2ca4df7c67216d1e880ec7a5b61a3bc36f6f71d48ffb",
+     "size": 7532972
     },
     "sud_18.parquet": {
-     "sha256": "5c12519c1ea6c9d73bcaa9b5badd46a27957221fe6712cb815e82ecbfb6b32a0",
-     "size": 9208794
+     "sha256": "c1e6c99da35b4e02bd8d77f298d627aa7d912699d7e6ad6e843ab77d1dd9347b",
+     "size": 9213897
     },
     "sud_19.parquet": {
-     "sha256": "bd6cd25c1a7d6fba0a78b82c6c23d99716229964a233285da39aa114737ac544",
-     "size": 11689125
+     "sha256": "5167803446064b02a1eacb970ec2744d7c7ae5164ae401bd5537ef5d92892af1",
+     "size": 11687648
     },
     "sud_20.parquet": {
-     "sha256": "92d335e6b7ef91148aab6d58b68837b19a1acc40b1368233f389311efa1007f4",
-     "size": 6090384
+     "sha256": "5ce6da06ea9a7ea2b5a1e3f7670f94127590e47377cbd05f8e99bc3e8b35972a",
+     "size": 6096450
     },
     "sud_21.parquet": {
-     "sha256": "3a6e76e9a6675f480b89c4a0de98f393c1921115c6e1af9d894134f0bf0a8092",
-     "size": 8054112
+     "sha256": "62ad24ae8738c43226e9ced4246fb8bd40e1c47436d18d52e5814b476156e64f",
+     "size": 8056941
     },
     "sud_22.parquet": {
-     "sha256": "97e4bb76cdc21b3fa84c4682c5b99ba9407a1ee0534e418d359e032ed2c86330",
-     "size": 19179003
+     "sha256": "761af04779fdc398073bfb7b2fa85d91a8a2f141dcb0f02dd2d3fef84b20f49d",
+     "size": 19187381
     },
     "sud_23.parquet": {
-     "sha256": "9d2d38386d87f0bdfcc752446e3b73371a547fa0a5146cfb5e18c9a59392ec33",
-     "size": 6416933
+     "sha256": "85e5e6f6ab1faa472b57517a2dd1e30aae4219c1c5ec12c597f2b240f736e8d4",
+     "size": 6419770
     },
     "sud_24.parquet": {
-     "sha256": "c84fc62f7d8c30a2497df46f88735c90461be64975f5b87b3e882e64dc9bd826",
-     "size": 10405473
+     "sha256": "d039fdca07d2532ded3829faeb417e35c71cb9a174dd2148444c4e91a36f1b91",
+     "size": 10402978
     },
     "sud_25.parquet": {
-     "sha256": "7fc3a966a9bf1eff30b4ae9bc550030700bc99b68e7f8b4bd680613b8867c801",
-     "size": 6802974
+     "sha256": "12bf3dbf9db02a13eca7e180ac54234523bbc8dba2af88efb4e7c72cab7d07bd",
+     "size": 6804014
     },
     "sud_26.parquet": {
-     "sha256": "32629cdb16d3b473e2c93b9287b67f7eddefc721f318673bf96e5f9921db784f",
-     "size": 11336544
+     "sha256": "cbc08a3b55f62c22367b3ecae26860211c0cbe7d7bc99b2d8017140b632b2838",
+     "size": 11339884
     },
     "sud_27.parquet": {
-     "sha256": "cf5d867fd29dc9e9e0e43d18c91270c2e730b422dfdb54fe093be113190118de",
-     "size": 9949594
+     "sha256": "d3c87d9479df02c51842d3a19b1f86443f175ef843a756290ea38b03485fb314",
+     "size": 9954155
     },
     "sud_28.parquet": {
-     "sha256": "004c03c03b567a25bf36867fb6bf105fcdace0caab9ecbc7091075b7c4155f66",
-     "size": 8332609
+     "sha256": "0675a13aef75e37da10c2e592dc768cae95a4b1d7a2b26618c7c6ae389654e0b",
+     "size": 8341814
     },
     "sud_29.parquet": {
-     "sha256": "9eca3e66530572f9f6b54f457073223a0ebc17a23804de9cef3b403def6e9ad5",
-     "size": 5754267
+     "sha256": "9dd92c6fc7f82ecfde069b5b880b3342766f78537fa5d2b86b970bfae1146185",
+     "size": 5756643
     },
     "sud_30.parquet": {
-     "sha256": "28652f2aad8b8b5e8ae1cc37c5246e507e1fe34369262786c983017f82dcaf1e",
-     "size": 14477398
+     "sha256": "35b31b710a24bde35c221e65d689f43c819441c716468126b4f476aa55ea0485",
+     "size": 14485210
     },
     "sud_31.parquet": {
-     "sha256": "45077274304197349798d5fab569dda6d0e2c10fa57d63143b2438e104248549",
-     "size": 6468838
+     "sha256": "12fb5429551274d6617cfb59c9f21d0ff355f5d7976c76ad7a65551433cee691",
+     "size": 6470539
     },
     "sud_32.parquet": {
-     "sha256": "6d8f088d779c60c323790927e83ec8c0103b0242b8094c48d318c79d176f0c5c",
-     "size": 6467279
+     "sha256": "4ed6ad2c0a3f9479a820977994beb9bb7b2456626cdf0921fc89c2f77662f1bb",
+     "size": 6468362
     },
     "sud_33.parquet": {
-     "sha256": "cd4e9899224aa1c654a7575ed1a5113f28f2c9a17085869c4ec66290a0a5849c",
-     "size": 9379546
+     "sha256": "c5f5ef5763c9a63ae5c2e3444dc27aafc030672f679cdacdf91bf89ab57b6415",
+     "size": 9379838
     },
     "sud_34.parquet": {
-     "sha256": "881db2b800da464c143dc82a783fd11ac460c809ae90b2b84977692fd67e7e3b",
-     "size": 16101409
+     "sha256": "e87c5270adda956063a41c6c411c4620340f0e3683148253cf8f4ddfdf0b9f48",
+     "size": 16125732
     },
     "sud_35.parquet": {
-     "sha256": "bfbe506493f81ded3575bc908fd4c27409636db1bc41cdf85070e3f9f114b72c",
-     "size": 5051926
+     "sha256": "59a7f24f6b50062f18eaa3efd6d020bd52003b9659f25c90f540b4892edc5b02",
+     "size": 5054731
     },
     "sud_36.parquet": {
-     "sha256": "c9017315c70a186e73c6a98ccf85f7e7fa04a3740f7d8344d10c0fb63ac69e6b",
-     "size": 4662575
+     "sha256": "88c245b685ee5517180ce9ac5d47ee4edfe8f24713bd48cd7214113e7f3b6b89",
+     "size": 4664422
     },
     "sud_37.parquet": {
-     "sha256": "a553bc373abc4d4473215fc3c6a43ef8e540c01b084e4754ea7438a4d5dc8ff6",
-     "size": 3845486
+     "sha256": "4f3baff6a136475aa625bc3f7099bb26e0935e6c11bc6a896a9f949527a0bc6f",
+     "size": 3848129
     },
     "sud_38.parquet": {
-     "sha256": "44459705afc86282396c9e9e6cf427a07bf658866f4aefdd1635d8a16a742d89",
-     "size": 9951117
+     "sha256": "38d3f5e3466b9d194bf7c472324e7fe1f29e07e1ab285b3e872875d0f1c4c873",
+     "size": 9956467
     },
     "sud_39.parquet": {
-     "sha256": "0ff7f1bec5208a4ed432169857d237e33625a44aa8106d296ff47e7983e689a4",
-     "size": 4400237
+     "sha256": "c8036c2cdc30447d1d0d3adf5469c3385c131aff1070702ebe6b90c16020b103",
+     "size": 4403268
     },
     "sud_40.parquet": {
-     "sha256": "13640fa468baa71a8c9a299852d59cb19aec9d59dbcc2c755b02aa51791a5eb8",
-     "size": 14626691
+     "sha256": "fb5585f066757306fed179e222f2ee39ced8c7144aa11c02340615d01f00e881",
+     "size": 14637054
     },
     "sud_41.parquet": {
-     "sha256": "b08aeb48403afe34eb007a2e44d734682e31376b9d35b27e2028495a30225412",
-     "size": 8425085
+     "sha256": "492a8e33157f025580f0454618bca8618c2e3264824c32356238875636e4c4da",
+     "size": 8434205
     },
     "sud_42.parquet": {
-     "sha256": "d626bff2c54a05b71ac2d348dec1c7d1742581818cd85760cb5b93acc03f35cc",
-     "size": 15076130
+     "sha256": "b77776a264328efe553bae6922fde1979df8319e1590c66ce0813cf04120e42b",
+     "size": 15076815
     },
     "sud_43.parquet": {
-     "sha256": "d97d9528222d1cb5d3d30642d2cbbf2d9f4e7675a0b05e23209a05571a7c7ae4",
-     "size": 13349261
+     "sha256": "2dda5748733c240ccdbd6019e08c43cfa3001a5a1b0f5ab10191dec931b3b42c",
+     "size": 13358431
     },
     "sud_44.parquet": {
-     "sha256": "aef7d47a8e167986dcc3d2ea059bbdcb3c67cd7d432144a33b0ae3df8fe154d2",
-     "size": 9476775
+     "sha256": "ae7214e2054a109067e6271d18cc062ec17267c4a3dcded87c63ff8e395d7731",
+     "size": 9488844
     },
     "sud_45.parquet": {
-     "sha256": "3ba532728d81ad18659d9e4eb90408a5e0dda40bded0842955d9b03d74489e6a",
-     "size": 10962781
+     "sha256": "43001ccbf33578cca2e15979e61d8c23012ba8ab7a14141688a5769e173e0fe2",
+     "size": 10972234
     },
     "sud_46.parquet": {
-     "sha256": "0a67b3494375e83f029be5e0da09d586721a4355f59fb1ffe0f3d3dbf965a7be",
-     "size": 22644264
+     "sha256": "b783d87395beabe071e8a2fcca558d3b62b850c720ceed9e3875f55035719777",
+     "size": 22664020
     },
     "sud_47.parquet": {
-     "sha256": "e8748fc6fc10a7601a0afdcbeab93eb3763407b3f5d681f26f0ab19363295c9d",
-     "size": 10415228
+     "sha256": "b5aaf74f2173b209519543c95fca0a602360df76a3b23ac2a47851fd5e8dd9f5",
+     "size": 10427066
     },
     "sud_48.parquet": {
-     "sha256": "4d559959e146d4e0ba21c1006d71e5983e18057ecf3ec802b681be950455a15d",
-     "size": 8449640
+     "sha256": "aa9af18bc7ce71ad3a1f27524b1f5685f62ed9b69098400cde7655371490c789",
+     "size": 8454753
     },
     "sud_49.parquet": {
-     "sha256": "37e0d71042ab208a9108db6a98dbb6226c7ff7a9fd90b0906f0dee092038bd34",
-     "size": 10330832
+     "sha256": "ce2bf113099c9892333661d71e447fe794070ae0fee4fdfa8186c8ea726effb6",
+     "size": 10342595
     },
     "sud_50.parquet": {
-     "sha256": "bd3d90e59a77f4528bbacb27c19ef6a2a3a79758b9cb01f8a115a365d886fd35",
-     "size": 19924365
+     "sha256": "426599efa7fdbb637e9933136466d004e6fa35da60a72110068c463637fc4965",
+     "size": 19935872
     },
     "sud_51.parquet": {
-     "sha256": "1ee991f3499ea20aa7ea20b1a4bfa01e4162e7c3926680b5b70499b4e2b454b0",
-     "size": 13836933
+     "sha256": "221cfe0504fab99978798043969cc50b3a26d2ba82d5e4be8faf856a3c3bb1a9",
+     "size": 13847510
     },
     "sud_52.parquet": {
-     "sha256": "fd868bdc16b3140aa1cd804d53ac9bba7ddf17ab9b5507c784aca9a54e9786ad",
-     "size": 15342303
+     "sha256": "2ce811ff253b9466bfbe2f644004585291447c9b8efeee127d45e2fa1d3cf97b",
+     "size": 15346006
     },
     "sud_53.parquet": {
-     "sha256": "6e70f3e1e2a188070b039ab50b619c1a9b938de0496ae3757a51a7e704cb1a67",
-     "size": 4292199
+     "sha256": "393a6f4fcdf7841c8e29e537f125a012ae03c412d1dc493f4226d9e75c8d4195",
+     "size": 4295771
     },
     "sud_54.parquet": {
-     "sha256": "e474796bdcd56e85bfdf74bd18eb12039c7c083637676c501de89548ed2b88ee",
-     "size": 7790690
+     "sha256": "ba52ef461f0dbcc9b773de34e959dcaa631bd8080da9f984d37108f7c86030b2",
+     "size": 7792874
     },
     "sud_55.parquet": {
-     "sha256": "562e4e6c6f60c8f82f3c4b07ee4cd30c8269714c8667a6f77d8d07275ea6ac95",
-     "size": 16322863
+     "sha256": "d74b40edaa8a53b738951ee91cf388ee70ee46d4e7d729cb83e2978a0f4e8c92",
+     "size": 16359495
     },
     "sud_56.parquet": {
-     "sha256": "940fe520a01a476a7856076257f94eef59b664b80910c59c4d11d3afded74cb3",
-     "size": 9873089
+     "sha256": "b5498dd566088f5aab81a3d9b9ee63daee2e626eb1779424ff0d59dc54e56ddd",
+     "size": 9870984
     },
     "sud_57.parquet": {
-     "sha256": "a5dfd868856c3bf803a2dfd3e0f3bd63d559977ebfb843cbbf8c8c99fbd4d853",
-     "size": 14815472
+     "sha256": "858d2b0b5394b393372abdbaf7016eabedf26b3cb29050f6b852bd934b60bb2a",
+     "size": 14820867
     },
     "sud_58.parquet": {
-     "sha256": "87e115216ffea292cfe675444842099807eeb2f59c409c06203f3fad3617be5d",
-     "size": 4156408
+     "sha256": "0b6d4a08b2a878893a7bb982353b4acb65d670913dabf51df293af981b8a11f2",
+     "size": 4157801
     },
     "sud_59.parquet": {
-     "sha256": "75d900560909196b4eac9b82884522fe259b7b8bdf0315213b3fa682c913d310",
-     "size": 6398374
+     "sha256": "5e1d23765a84f39e0b8ab59e092ebb0a1109d0856535539e8c3cccbc28c7566f",
+     "size": 6398984
     },
     "sud_60.parquet": {
-     "sha256": "31c5b6e1a5e2ce854b37cd3eb8bff2250b6807bfa776757fa17218accbc1dc02",
-     "size": 2378323
+     "sha256": "b24f05c48ac00a82324ed63be05e249232b6605c3185e7b97f63bda19fd4e42b",
+     "size": 2379066
     },
     "sud_61.parquet": {
-     "sha256": "930506e39f6fe63a4fd546fe460038be999b109a612c36b62812da92f6893d58",
-     "size": 2325611
+     "sha256": "64fd60c3f244b21104b7b53d7ad08ecf31aecd4de652e969b3c6867d2ac1a675",
+     "size": 2326873
     },
     "sud_62.parquet": {
-     "sha256": "9ee0f1d5fd73955594412bf8fc82b043defd0af4e586db245931b96c293424c4",
-     "size": 3764868
+     "sha256": "78f101b854032e1b2b059f5ef1cb66ae7b9e7ce0b1f0158d14c799d6fa404d0a",
+     "size": 3765381
     },
     "sud_63.parquet": {
-     "sha256": "9f3e419eeb21e83bc1153ddcec7738422709138c19635d0f2b69f425f3264e9a",
-     "size": 2229046
+     "sha256": "c9c0f1dc1244de305416211df6c0f8c2ccf68622063e269a1e43ef39df1259a4",
+     "size": 2229214
     },
     "sudy_prefiksy.parquet": {
-     "sha256": "a6905365245bd8e5c53a4313cf0997d68032575a9ad0394f28c72ae57965cfe5",
-     "size": 20052
+     "sha256": "5c7b653b61085b01c69b94606e63946cf2208af9bcb47e3decfcb8d7187ffc88",
+     "size": 20034
     },
     "zvedennia_suddi.parquet": {
-     "sha256": "aae7d938b41ffab9a35ac011d1f2b41fdf3943a11042f94ad80a922a4878ef0c",
-     "size": 3022235
+     "sha256": "10a15707598715d90650e3ae86fc47ae44c4dd81653d57576aba727de58a648b",
+     "size": 3015332
     }
    },
    "poperedzhennia": [],
@@ -1192,15 +1192,15 @@
     "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51938303904",
     "sha": "e6ccc8bd6569b088b69285f25961827e8525e7ff"
    },
-   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/51959984749",
+   "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/52074284452",
    "porozhni": [],
    "doc_bloky": [
     248,
     285
    ],
-   "novi_vid": "2026-11-26",
-   "novi_do": "2026-12-25",
-   "tag": "p-20261226-1620"
+   "novi_vid": "2026-11-27",
+   "novi_do": "2026-12-26",
+   "tag": "p-20261227-0923"
   },
   "arkhiv": {
    "format": 1,
@@ -3306,5 +3306,5 @@
    "tag": "a-20261224-0747"
   }
  },
- "onovleno": "2026-12-26T16:33"
+ "onovleno": "2026-12-27T09:39"
 }
