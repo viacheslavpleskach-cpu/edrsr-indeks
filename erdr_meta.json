@@ -1,9 +1,9 @@
 {
  "format": 1,
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "e-20261227-1006",
- "zibrano": "2026-12-27T10:06",
- "perevireno": "2026-12-27T17:47",
+ "tag": "e-20261228-1001",
+ "zibrano": "2026-12-28T10:01",
+ "perevireno": "2026-12-28T10:01",
  "sudy": {
   "2606": "Печерський районний суд міста Києва",
   "4824": "Київський апеляційний суд",
@@ -168,11 +168,11 @@
    "bez_nomera": 35770
   },
   "2026": {
-   "dokumentiv": 105450,
+   "dokumentiv": 105502,
    "z_tekstom": 86550,
    "ne_zavantazheno": 3,
    "nemaie_failu": 0,
-   "vylucheno": 18883,
+   "vylucheno": 18935,
    "z_nomerom": 53596,
    "par": 61078,
    "nomeriv": 13771,
@@ -270,10 +270,8 @@
  },
  "kliuch_versiia": 2,
  "prychyny_zmin": {
-  "повтор 404": 7047,
-  "повтор непридатного тексту": 103,
   "повтор невдалого завантаження": 4,
-  "новий": 596
+  "новий": 52
  },
  "testy_zbiracha": {
   "protses": "Тести edrsr.py",
@@ -281,7 +279,7 @@
   "zapusk": "https://github.com/viacheslavpleskach-cpu/edrsr-tool/actions/runs/51938303904",
   "sha": "e6ccc8bd6569b088b69285f25961827e8525e7ff"
  },
- "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/52078383755",
+ "zapusk_zbirky": "https://github.com/viacheslavpleskach-cpu/edrsr-indeks/actions/runs/52252543408",
  "zbirach_git": "e6ccc8bd6569b088b69285f25961827e8525e7ff",
  "zalezhnosti": {
   "python": "3.12.16",
@@ -329,8 +327,8 @@
    "sha256": "ec60e42fd076c1960a1c70f133a0d468641b208f1ec1e034dc092aa6e34af5fe"
   },
   "dok_2026.parquet": {
-   "bytes": 2564742,
-   "sha256": "5ffd1eace5dd7342a02b44c346dbf56ffd8473c16b0396f87cc75bde93abbff2"
+   "bytes": 2565457,
+   "sha256": "6eb9c2ed404681749081376c13d68e07a89c26f59045962328a217c0e940f70f"
   },
   "opysky_2018.parquet": {
    "bytes": 42221,
@@ -405,8 +403,8 @@
    "sha256": "89a71aeb157d3ec3c6df23ab58dbfa616906aaa6564e9b7070b08c1ecb338d36"
   },
   "erdr.json": {
-   "bytes": 11787,
-   "sha256": "da85f92dc30adf208f269f8de65d8f6315bd025320dfc0d4285f3fca778b2754"
+   "bytes": 11784,
+   "sha256": "64d4c4a93956144a060320b3ed9341777c38ffc5cb95b0d777a01c1316fa394c"
   }
  }
 }
