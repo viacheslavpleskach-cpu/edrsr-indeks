@@ -74,12 +74,24 @@
     "2": 12409,
     "3": 32
    }
+  },
+  {
+   "n": 7,
+   "zibrano": "2026-12-31T09:22",
+   "poperednii": "2026-12-30T17:22",
+   "novi_do": "2026-12-30",
+   "kilkist": {
+    "0": 40688,
+    "1": 2492,
+    "2": 35573,
+    "3": 44
+   }
   }
  ],
- "podii": 329933,
+ "podii": 408730,
  "ostannii": {
-  "zibrano": "2026-12-30T17:22",
-  "novi_do": "2026-12-29",
+  "zibrano": "2026-12-31T09:22",
+  "novi_do": "2026-12-30",
   "roky": [
    2025,
    2026
@@ -87,17 +99,17 @@
  },
  "versiia": "1.0.0",
  "avtor": "В'ячеслав Плескач",
- "dokumentiv": 18535714,
+ "dokumentiv": 18578894,
  "files": {
   "podii.parquet": {
-   "bytes": 44816,
-   "sha256": "34005ef169ee1a9b3c26111db4e72f84f654d173b9ecaf11d5b5fadd1c8eb927"
+   "bytes": 60007,
+   "sha256": "829ec871f3c1f42546c3226ad5c0516d37a83aedc5af5964caa7788b5c6b8444"
   },
   "stan.parquet": {
-   "bytes": 447496,
-   "sha256": "a8141ef24c358fec3b40c6b3962864f0ca736188045bbf6b0441d851eff6fed5"
+   "bytes": 447947,
+   "sha256": "d43641461a5cb06d46fb00073ac44ab21f67a623bab43a11d15f02e3840cc040"
   }
  },
  "repo": "viacheslavpleskach-cpu/edrsr-indeks",
- "tag": "z-20261230-0923"
+ "tag": "z-20261231-0922"
 }
